@@ -1,6 +1,6 @@
 {
-  "source_mapped_files_verified": 1618,
-  "python_sources_AST_checked": 77,
+  "source_mapped_files_verified": 1619,
+  "python_sources_AST_checked": 78,
   "shell_sources_syntax_checked": 47,
   "phonecar_help_passed": true,
   "phone_unit_pytest": "26 passed, 3 skipped (pytest-asyncio not installed)",
@@ -17,5 +17,6 @@
       "exists": true
     }
   ],
-  "removed_nonfunctional_dangling_package_doc_link": "tools/rviz-remote/gtk-vnc/usr/share/doc/python3-gi-cairo/changelog.Debian.gz"
+  "removed_nonfunctional_dangling_package_doc_link": "tools/rviz-remote/gtk-vnc/usr/share/doc/python3-gi-cairo/changelog.Debian.gz",
+  "photo_viewer_coverage_added": true
 }

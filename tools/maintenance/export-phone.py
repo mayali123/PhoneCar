@@ -84,6 +84,7 @@ def collect():
         if p.is_file() and not p.is_symlink() and not p.suffix:add(p,'runtime/vslam/bin/'+p.name,'runtime',True)
     for p in (h/'.local/lib/mi6-rviz').iterdir():
         if p.is_file():add(p,'home/.local/lib/mi6-rviz/'+p.name,'runtime'if p.suffix=='.so'else'source',True)
+    tree(h/'.local/lib/mi6-camera','home/.local/lib/mi6-camera')
     for name in ['mi6-imu','mi6-camera']:
         tree(Path('/usr/local/lib')/name,'system/usr/local/lib/'+name)
         tree(Path('/usr/local/share')/name,'system/usr/local/share/'+name)

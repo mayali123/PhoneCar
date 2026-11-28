@@ -8092,6 +8092,11 @@
       "phone_path": "/usr/local/src/mi6-imu/registry/qmi/sns_reg.h",
       "sha256": "e6b7316aa36c82aabafcb9c57200cbd1258ac2405814c17a1236fb4edead3f47",
       "bytes": 564
+    },
+    "phone/.local/lib/mi6-camera/mi6-photo-viewer.py": {
+      "phone_path": "/home/sagit/.local/lib/mi6-camera/mi6-photo-viewer.py",
+      "sha256": "8ae84d6244a91465b8630f4956b7f8d0112867d1b8265fbc934b629ff82a7fdf",
+      "bytes": 5427
     }
   },
   "external_assets": {

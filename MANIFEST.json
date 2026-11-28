@@ -14,8 +14,8 @@
     },
     "SOURCE_MAP.json": {
       "type": "file",
-      "bytes": 472321,
-      "sha256": "98221eb110a22d4491ae8dc6dbeb8ce2ad8287688c22982009d0222c6122f93b"
+      "bytes": 472566,
+      "sha256": "046637f6e87c3b62606ccb5aa4a86377f763833485920e7182bce605bccda6da"
     },
     "THIRD_PARTY.md": {
       "type": "file",
@@ -24,13 +24,13 @@
     },
     "VALIDATION.json": {
       "type": "file",
-      "bytes": 811,
-      "sha256": "c877b3a4f395c0fb9af5b1dac46d172881c2e9550cbe4d238be3a7e8fed00173"
+      "bytes": 850,
+      "sha256": "f488a1b9af64a0772ac8fde6651ab7e9b192742bd2182115f1214ce4f8c7c12b"
     },
     "VALIDATION.md": {
       "type": "file",
       "bytes": 1581,
-      "sha256": "6bf0171d7b340a7c70a7b07f5bd0af381aed2bcb255e6f464216a48fcff1dd67"
+      "sha256": "8aef5cc8c24cb018cbe46e4af343ad61ef0e72253023e1cfb4036e9364c3b0b7"
     },
     "docs/ARCHITECTURE.md": {
       "type": "file",
@@ -96,6 +96,11 @@
       "type": "file",
       "bytes": 463,
       "sha256": "f8f50cabd396a0211382723ee8a78f86444ee458e626813825cc19f664db6b90"
+    },
+    "phone/.local/lib/mi6-camera/mi6-photo-viewer.py": {
+      "type": "file",
+      "bytes": 5427,
+      "sha256": "8ae84d6244a91465b8630f4956b7f8d0112867d1b8265fbc934b629ff82a7fdf"
     },
     "phone/.local/share/applications/mi6-photo-viewer.desktop": {
       "type": "file",
@@ -8244,8 +8249,8 @@
     },
     "tools/maintenance/export-phone.py": {
       "type": "file",
-      "bytes": 9266,
-      "sha256": "da7cce4e3c94460c77a2484471811285f17c7065d28a8430b5f79f8ec3f7b87e"
+      "bytes": 9331,
+      "sha256": "c749404472ad60a2f07f6cf284cb648f6b34dc748d47b55121b0b5300f6537d9"
     },
     "tools/maintenance/inventory-phone.py": {
       "type": "file",
