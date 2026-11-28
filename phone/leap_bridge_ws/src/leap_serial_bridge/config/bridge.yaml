@@ -1,0 +1,15 @@
+leap_serial_bridge:
+  ros__parameters:
+    device: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0
+    baud: 230400
+    target_system: 1
+    target_component: 1
+    reconnect_seconds: 2.0
+    stale_seconds: 2.0
+    publish_odom_tf: true
+    odom_frame: odom
+    base_frame: base_link
+    imu_frame: imu_link
+    laser_frame: laser_frame
+    ultrasonic_frame: ultrasonic_link
+    battery_frame: battery

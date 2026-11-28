@@ -1,0 +1,12 @@
+{
+  "kernel_source_repository": "https://github.com/mayali123/sagit_xiaomi6_Ubuntu22",
+  "kernel_source_commit": "eb884541bea6558d5f5f265b531be4c1aa41bdcc",
+  "scope": "R7 kernel remains maintained separately. These phone-installed driver-source hashes are reference only, not a claim all match this commit.",
+  "phone_driver_source_sha256": {
+    "/usr/local/src/mi6-usb-host/mi6-pmi8998-extcon.c": "6b56336214d832ae299a944fa96c2b67395a2e66aeb8d0aa4751801139db0aa9",
+    "/usr/local/src/mi6-imu/driver/sns_smgr.h": "136ef9f085391f2cb2518a99d58426813d519ac395abe5d4aa79332c30e8d45f",
+    "/usr/local/src/mi6-imu/driver/mi6-smgr-core.c": "179e3e179e855dc9cc2fabb5b868b2dcd8bec919d406ef20eb892dfb11517148",
+    "/usr/local/src/mi6-imu/driver/sns_smgr.c": "731d36cf3292e7ce9e4f549a27bc70f9ffaaee17ec04c9dbab4190669e24b673",
+    "/usr/local/src/mi6-imu/driver/include/linux/iio/common/qcom_smgr.h": "9ad8925e8f10dea3aca4b63545225d752ed963d6cc4e1c73bd4d3be01d0c0710"
+  }
+}

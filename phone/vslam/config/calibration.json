@@ -1,0 +1,136 @@
+{
+  "rms_pixels": 0.366621630655748,
+  "views": 22,
+  "resolution": [
+    800,
+    600
+  ],
+  "K": [
+    [
+      712.6500989535921,
+      0.0,
+      396.8438866361401
+    ],
+    [
+      0.0,
+      711.6352424797334,
+      310.2294838166365
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "D": [
+    [
+      -0.11493423941639053,
+      0.17715531683764718,
+      0.00033334765633096045,
+      0.0020155283872149523,
+      0.0
+    ]
+  ],
+  "source_images": "/home/sagit/vslam/runs/calibration-20261121-094249",
+  "selected_images": [
+    "001.jpg",
+    "002.jpg",
+    "003.jpg",
+    "004.jpg",
+    "007.jpg",
+    "008.jpg",
+    "012.jpg",
+    "013.jpg",
+    "014.jpg",
+    "016.jpg",
+    "017.jpg",
+    "018.jpg",
+    "019.jpg",
+    "020.jpg",
+    "021.jpg",
+    "024.jpg",
+    "025.jpg",
+    "030.jpg",
+    "033.jpg",
+    "034.jpg",
+    "035.jpg",
+    "037.jpg"
+  ],
+  "rejected_images": [
+    {
+      "image": "005.jpg",
+      "reason": "subpixel SB detection failed"
+    },
+    {
+      "image": "006.jpg",
+      "reason": "subpixel SB detection failed"
+    },
+    {
+      "image": "009.jpg",
+      "initial_rms": 3.7647087574005127
+    },
+    {
+      "image": "010.jpg",
+      "reason": "subpixel SB detection failed"
+    },
+    {
+      "image": "011.jpg",
+      "initial_rms": 1.4796874523162842
+    },
+    {
+      "image": "015.jpg",
+      "initial_rms": 1.5472568273544312
+    },
+    {
+      "image": "022.jpg",
+      "initial_rms": 2.808931589126587
+    },
+    {
+      "image": "023.jpg",
+      "reason": "subpixel SB detection failed"
+    },
+    {
+      "image": "026.jpg",
+      "initial_rms": 1.5408425331115723
+    },
+    {
+      "image": "027.jpg",
+      "initial_rms": 2.2864041328430176
+    },
+    {
+      "image": "028.jpg",
+      "initial_rms": 2.312300682067871
+    },
+    {
+      "image": "029.jpg",
+      "initial_rms": 2.1942965984344482
+    },
+    {
+      "image": "031.jpg",
+      "initial_rms": 1.5539249181747437
+    },
+    {
+      "image": "032.jpg",
+      "initial_rms": 3.7461142539978027
+    },
+    {
+      "image": "036.jpg",
+      "initial_rms": 4.581734657287598
+    }
+  ],
+  "initial_rms_pixels": 1.5632105289379947,
+  "holdout_rms_pixels": [
+    0.7872623205184937,
+    0.2929784059524536,
+    0.16979902982711792,
+    0.37855467200279236,
+    0.261983722448349
+  ],
+  "holdout_mean_rms_pixels": 0.3781156301498413,
+  "focal_train_full_relative_change": 0.006596039608227522,
+  "camera_name": "Maturo_CAM_1CDBD49798B0",
+  "camera_model": "OV3660",
+  "accepted": true,
+  "note": "High-error views rejected using initial fit; holdout evaluated on retained clean images. Intrinsics only, arbitrary square units.",
+  "measured_receive_fps_during_build": 8.935877482053034
+}

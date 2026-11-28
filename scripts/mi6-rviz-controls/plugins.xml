@@ -1,0 +1,5 @@
+<library path="mi6_rviz_controls">
+  <class name="mi6_rviz_controls/ReverseOrtho" type="mi6_rviz_controls::ReverseOrtho" base_class_type="rviz_common::ViewController">
+    <description>Orthographic map view with reversed drag direction. Wheel zoom and UI coordinates unchanged.</description>
+  </class>
+</library>

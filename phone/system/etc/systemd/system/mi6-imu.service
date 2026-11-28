@@ -1,0 +1,14 @@
+[Unit]
+Description=Xiaomi Mi6 SLPI accelerometer and gyroscope IIO bridge
+Requires=mi6-sensor-registry.service
+After=mi6-sensor-registry.service
+Before=iio-sensor-proxy.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/sbin/modprobe mi6-smgr
+ExecStop=/sbin/modprobe -r mi6-smgr
+
+[Install]
+WantedBy=multi-user.target

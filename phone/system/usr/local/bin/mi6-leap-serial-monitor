@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""Receive-only LEAP UART diagnostics. No commands, raw payload dumps or CSV."""
+import argparse
+from collections import Counter
+import fcntl
+import os
+import select
+import struct
+import termios
+import time
+
+# Checked against the LEAP firmware's bundled MAVLink headers.
+MESSAGES = {0: ('HEARTBEAT', 50), 1: ('SYS_STATUS', 124), 26: ('SCALED_IMU', 170),
+            30: ('ATTITUDE', 39), 31: ('ATTITUDE_QUATERNION', 246),
+            132: ('DISTANCE_SENSOR', 85), 147: ('BATTERY_STATUS', 154),
+            254: ('DEBUG', 46), 330: ('OBSTACLE_DISTANCE', 23),
+            331: ('ODOMETRY', 91), 339: ('RAW_RPM', 199),
+            390: ('ONBOARD_COMPUTER_STATUS', 156)}
+
+
+def checksum(data):
+    crc = 0xffff
+    for value in data:
+        tmp = value ^ (crc & 0xff)
+        tmp ^= (tmp << 4) & 0xff
+        crc = ((crc >> 8) ^ (tmp << 8) ^ (tmp << 3) ^ (tmp >> 4)) & 0xffff
+    return crc
+
+
+class Frames:
+    def __init__(self):
+        self.buffer = bytearray()
+        self.valid = Counter()
+        self.bad_crc = 0
+        self.unchecked = 0
+
+    def feed(self, data):
+        self.buffer.extend(data)
+        while self.buffer:
+            if self.buffer[0] not in (0xfd, 0xfe):
+                del self.buffer[0]
+                continue
+            if len(self.buffer) < 3:
+                return
+            v2 = self.buffer[0] == 0xfd
+            head = 10 if v2 else 6
+            if v2 and self.buffer[2] & ~1:
+                del self.buffer[0]
+                continue
+            length = self.buffer[1]
+            end = head + length
+            size = end + 2 + (13 if v2 and self.buffer[2] & 1 else 0)
+            if len(self.buffer) < size:
+                return
+            packet = self.buffer[:size]
+            msgid = int.from_bytes(packet[7:10], 'little') if v2 else packet[5]
+            definition = MESSAGES.get(msgid)
+            if definition is None:
+                self.unchecked += 1
+                del self.buffer[:size]
+                continue
+            actual = int.from_bytes(packet[end:end + 2], 'little')
+            if checksum(packet[1:end] + bytes([definition[1]])) != actual:
+                self.bad_crc += 1
+                del self.buffer[0]
+                continue
+            self.valid[definition[0]] += 1
+            del self.buffer[:size]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('device', help='/dev/ttyUSB0, /dev/ttyACM0 or /dev/serial/by-id/...')
+    parser.add_argument('--baud', type=int, choices=(115200, 230400, 921600), default=230400)
+    parser.add_argument('--seconds', type=float, default=15)
+    args = parser.parse_args()
+    if args.seconds <= 0:
+        parser.error('--seconds must be positive')
+    fd = os.open(args.device, os.O_RDONLY | os.O_NOCTTY | os.O_NONBLOCK)
+    old = None
+    try:
+        fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        old = termios.tcgetattr(fd)
+        new = termios.tcgetattr(fd)
+        new[0] = new[1] = new[3] = 0
+        new[2] = termios.CLOCAL | termios.CREAD | termios.CS8
+        new[4] = new[5] = getattr(termios, 'B' + str(args.baud))
+        new[6][termios.VMIN] = new[6][termios.VTIME] = 0
+        termios.tcsetattr(fd, termios.TCSANOW, new)
+        print(f'Receive only: {args.device}, {args.baud} baud, 8N1; no application bytes sent.', flush=True)
+        frames = Frames()
+        total = 0
+        start = time.monotonic()
+        report = start
+        while time.monotonic() - start < args.seconds:
+            readable, _, _ = select.select([fd], [], [], min(0.5, args.seconds - (time.monotonic() - start)))
+            if readable:
+                chunk = os.read(fd, 4096)
+                total += len(chunk)
+                frames.feed(chunk)
+            now = time.monotonic()
+            if now >= report:
+                print(f'{now-start:.1f}s bytes={total} valid_MAVLink={dict(frames.valid)} '
+                      f'bad_crc={frames.bad_crc} other_message_candidates={frames.unchecked}', flush=True)
+                report = now + 1
+        print(f'Done: {total} bytes, {sum(frames.valid.values())} known MAVLink frames with valid CRC.')
+        if not frames.valid:
+            print('No known MAVLink frames verified. micro-ROS UART needs an Agent; also check firmware mode/baud.')
+    finally:
+        try:
+            if old is not None:
+                termios.tcsetattr(fd, termios.TCSANOW, old)
+        finally:
+            os.close(fd)
+
+
+if __name__ == '__main__':
+    main()

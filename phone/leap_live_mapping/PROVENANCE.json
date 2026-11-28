@@ -1,0 +1,77 @@
+{
+  "source": "artifacts/leap-recordings/rosbag2_2026_11_16-23_18_14/mapping/optimized-231814-final",
+  "source_config_sha256": "ebcd80a82df586bf0a14c1be33d62f045c9ace0278c077be9723a77d6d2c764f",
+  "live_changes": {
+    "published_frame": "odom",
+    "provide_odom_frame": false,
+    "use_pose_extrapolator": false
+  },
+  "reason": "Bridge owns odom -> base_link; Cartographer publishes map -> odom at the same scan epoch as published_to_tracking. SLAM estimator tuning unchanged.",
+  "extrinsics": "Upstream nominal, not measured calibration",
+  "motion_commands_published": false,
+  "online_build_fix": "cartographer-online-gflags.patch",
+  "sha256": {
+    "check_live.py": "78ad5e70e7fadb57efb7ee4e42c6da4877e4c5ec7b497809a1e740fd5708d53c",
+    "cartographer-online-gflags.patch": "b009147b2c4fb427ac6c53ac890e1619bf60d5ec024af4f25b4d4d7b6b044df1",
+    "config.lua": "081b902c524bae4de97a5640181399415e6fbe617af267c5a9e0634a9a32db2b",
+    "launch.py": "695c3091289e3f65f719c05f5e063c52b696c8b21d2a2331ac93708fa828b6e7",
+    "run.sh": "29d6bb03be64650d05ad14ec17594e0507848ef5af8b0b53efb69b40c4bb7f05",
+    "live.rviz": "477ba15af8c81d75a5a0d0037de0f65cf36de53d1c2419f74dfa47d927b01add",
+    "README.txt": "63c19ee0a0aa86f848cb973084dd7d239e9da94ad547b6a63c285ee810076cbf",
+    "sensors.urdf": "3cf9d07c252e1d7b3c45908eb08a75433c49417fb46e02ae708962ede2f7a6ce",
+    "save.py": "d770b0037a156b930af8b641458c29f0fe3ecd301b0390a270da5ece8b68557f",
+    "manage.sh": "e9761ba9e313df7519c8ab25e7bb7e0b0e6ad9190cee0d4b934b995d6354b14e",
+    "remote.rviz": "39818753037a441a77e7245a069dfbb6bd4bb109f651e8151382e3eac4dd0131",
+    "remote-display.py": "88ab6acb433a5db48b9b260a14f7ee01368d6cc2e374e4e11bd4aa9873f52262",
+    "pbstream_trajectory.py": "d1ab6a84c1207a1fc9779d1eb04313fc08982dc1ab61e99b64960e2ad2d8e3ce",
+    "replay_alignment.py": "7a13fc1df1c0a6b4273581dbb873a9f6744009aa329f65a50fe34af5c2ac5763",
+    "replay-display-test.py": "115ceb33513cfb177b7cca212b0b1393961b76111f7d7868e090591d026bb951",
+    "bridge-time-precision.patch": "e3c62a5b8e0c5c99c072e8f951ea2c7487eacffeddaf47cbf37a3e51411483f1",
+    "test_bridge_time_precision.py": "9ef197d821d9fd61d1e7e22c80d4903b2326925b810392fa29d72e711d4396a5"
+  },
+  "timing_fix_20261119": {
+    "bridge_patch": "bridge-time-precision.patch",
+    "sensor_timestamp_precision_ns": 100,
+    "max_quantization_ns_exclusive": 100,
+    "reason": "Exact representation in Cartographer 100ns ticks avoids next-transform waits; no fabricated beam timestamps",
+    "evidence": "logs/leap-alignment-20261119/",
+    "original_conversion_sha256": "55e3fbe37f7c0a9dab9d30ce9f4c9ae94f821d15b02bcb193a10d782a06a72d6",
+    "fixed_conversion_sha256": "3b60f4db9e521e2ab4d6adeb86dc0637a97794a32b21b4e9b459aa35e7c1942b"
+  },
+  "replay_fix_20261119": "Read final tracking trajectory from paired map.pbstream; reconstruct full map->odom corrections using recorded odometry and sensor mounting; do not mix final map with historical online map TF.",
+  "runtime_mutable_files": {
+    "remote.rviz": "RViz saves GUI layout and camera settings; this hash is the verified snapshot at handoff, later user changes are expected."
+  },
+  "car_pose_display_20261119": {
+    "frame": "base_link",
+    "fixed_frame": "map",
+    "display": "rviz_default_plugins/Axes",
+    "length_m": 0.35,
+    "radius_m": 0.015,
+    "extra_tf_publishers": false,
+    "motion_commands_published": false
+  },
+  "optional_recording_20261119": {
+    "default_recording": false,
+    "enable_command": "./manage.sh start --record",
+    "per_run_flag_file": "recording-enabled",
+    "maps_saved_in_both_modes": true,
+    "existing_runs_unchanged": true
+  },
+  "gpu_readback_20261119": {
+    "mode": "sync",
+    "rviz_target_fps": 30,
+    "vgl_fps_limit": 30,
+    "gpu_frequency_policy": "unchanged; test minimum restored to 257000000 Hz",
+    "profile_scope": "phone renderer/readback into X proxy, not viewer end-to-end FPS",
+    "baseline_profile_fps_median": 8.75,
+    "sync_profile_fps_median": 17.06,
+    "ssh_x_c_direct_short_test_fps": "approximately 3-5 on current Wi-Fi"
+  },
+  "window_size_restore_20261119": {
+    "width": 1024,
+    "height": 720,
+    "saved_oversized_qt_layout_removed": true,
+    "sensor_and_mapping_settings_changed": false
+  }
+}

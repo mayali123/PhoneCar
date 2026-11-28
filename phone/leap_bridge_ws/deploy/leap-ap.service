@@ -1,0 +1,17 @@
+[Unit]
+Description=Mi6 car Wi-Fi access point and DHCP
+After=NetworkManager.service
+Requires=NetworkManager.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/leap-ap run
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=45
+KillMode=mixed
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

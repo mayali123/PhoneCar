@@ -1,0 +1,13 @@
+--- a/src/leap_serial_bridge/leap_serial_bridge/conversion.py
++++ b/src/leap_serial_bridge/leap_serial_bridge/conversion.py
+@@ -8,6 +8,10 @@
+ 
+ 
+ def stamp(ns):
++    # Cartographer represents time in 100 ns ticks. Keep sensor headers and
++    # derived odom TF exactly representable, avoiding waits for a future TF
++    # caused by sub-tick rounding. This changes each stamp by less than 100 ns.
++    ns = (int(ns) // 100) * 100
+     return Time(sec=int(ns // 1000000000), nanosec=int(ns % 1000000000))
+ 
+ 

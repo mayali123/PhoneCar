@@ -1,0 +1,11 @@
+{
+  "initial_stale_port": 48087,
+  "real_vglclient": true,
+  "ssh_mocked": true,
+  "phone_or_robot_access": false,
+  "stale_property_after_killed_client_reproduced": true,
+  "stale_property_recovered": true,
+  "duplicate_preserves_existing_session": true,
+  "normal_exit_cleans_client_listener_and_x_property": true,
+  "restart_after_clean_exit": true
+}

@@ -1,0 +1,13 @@
+{
+  "packages": "gir1.2-gtk-vnc-2.0, libgtk-vnc-2.0-0, libgvnc-1.0-0",
+  "version": "1.5.0-1build1",
+  "architecture": "amd64",
+  "origin": "Ubuntu stonking universe; apt-get download with configured Ubuntu repository",
+  "upstream_source": "https://download.gnome.org/sources/gtk-vnc/1.5/gtk-vnc-1.5.0.tar.xz",
+  "ubuntu_source": "https://launchpad.net/ubuntu/+source/gtk-vnc/1.5.0-1build1",
+  "deb_sha512": {
+    "gir1.2-gtk-vnc-2.0_1.5.0-1build1_amd64.deb": "7d428eec294662f4a56c8d3f7e13641f3487c45d303fd7a3ae04ff73a15d4312056d0c205dc9d951ea2a4569fd557e87255773b836363de8eb634b3e04ee3dd2",
+    "libgtk-vnc-2.0-0_1.5.0-1build1_amd64.deb": "9b7d0c473d602eb715a39e8df3fa07f82d5f9ac653aae21fe5424b42eeb31020aa72fc9009459650a7fc9da1e47176a817e28abae9a9755eb5a9c4cd908d19d2",
+    "libgvnc-1.0-0_1.5.0-1build1_amd64.deb": "a9b2ca2e4f251c547c5cfd8a183a57fd01a5c40642bec324f93032fa5c4c9be5ed10f87c0b5c925997fc2c6d3b4c40d9c32a398a143eb04bb975ba1f549de193"
+  }
+}

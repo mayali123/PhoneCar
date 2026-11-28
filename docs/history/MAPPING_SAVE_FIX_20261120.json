@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-20",
+  "cause": "Cartographer AddOdometryData aborted on duplicate timestamp after serial attach; save service disappeared",
+  "failed_run": "20261120-194416-CBu2PK",
+  "failed_run_contains_pbstream_or_bag": false,
+  "valid_run": "20261120-195027-ChUM9b",
+  "isolated_ros_test_passed": true,
+  "injected_inputs": 6,
+  "accepted_samples": 3,
+  "valid_samples_unmodified": true,
+  "actual_finish_write_state_and_grid_export_passed": true,
+  "original_control_and_tf_unchanged": true,
+  "kernel_changed": false,
+  "mapping_active_after_validation": false,
+  "files": {
+    "launch.py": "409c8f1778d08f27a8668a2f68eb735ecbbb730bc09fdcd97d32af43a3a83dcd",
+    "manage.sh": "39bafbe2a587d04440191e3d97b82acda88172beae4c66f21ee481b488b29fc1",
+    "save.py": "17a62137678683bab913d4aca04828de6782557539a9ff7e217ed907aa7de475",
+    "odom_guard.py": "786fa7b8cf4363e2417b47df5f9efc566afb0211ba5d4505c751f46786965c2f"
+  }
+}

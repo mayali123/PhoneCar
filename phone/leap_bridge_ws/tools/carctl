@@ -1,0 +1,24 @@
+#!/bin/bash
+set -e
+case "${1:-status}" in
+  status) systemctl --no-pager status leap-serial.service leap-web.service leap-ap.service ;;
+  start) sudo systemctl start leap-serial.service leap-web.service ;;
+  stop) sudo systemctl stop leap-web.service; sudo systemctl stop leap-serial.service ;;
+  restart) sudo systemctl stop leap-web.service; sudo systemctl restart leap-serial.service; sudo systemctl start leap-web.service ;;
+  logs) journalctl -u leap-serial.service -u leap-web.service -u leap-ap.service -n 100 -f ;;
+  ap)
+    case "${2:-status}" in
+      on) sudo systemctl enable --now leap-ap.service ;;
+      off) sudo systemctl disable --now leap-ap.service ;;
+      status)
+        systemctl --no-pager status leap-ap.service || true
+        nmcli -f GENERAL.STATE,GENERAL.CONNECTION,IP4.ADDRESS device show mi6ap0 || true
+        ap_ipv4=$(nmcli -g IP4.ADDRESS device show mi6ap0 2>/dev/null | head -n 1)
+        if [ -n "$ap_ipv4" ]; then
+          echo "遥控网页：http://${ap_ipv4%/*}:8080"
+        fi ;;
+      logs) journalctl -u leap-ap.service -n 100 -f ;;
+      *) echo 'Usage: carctl ap on|off|status|logs' >&2; exit 2 ;;
+    esac ;;
+  *) echo 'Usage: carctl status|start|stop|restart|logs|ap [on|off|status|logs]' >&2; exit 2 ;;
+esac

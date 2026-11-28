@@ -1,0 +1,2 @@
+# SMGR axes are rotated relative to the panel; calibrated with the phone upright.
+SUBSYSTEM=="iio", ATTR{name}=="mi6-smgr-accel", ENV{ACCEL_MOUNT_MATRIX}="0,-1,0;-1,0,0;0,0,-1"

@@ -1,0 +1,31 @@
+# Generated workspaces and experiment data
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/build/
+**/install/
+**/log/
+**/logs/
+**/runs/
+**/run/
+**/backups/
+**/datasets/
+**/leap_mapping_runs/
+*.db3
+*.mcap
+*.pbstream
+*.osa
+*.pgm
+*.bag
+# Large assets and exact compiled runtime travel in the delivery archive.
+/offline-assets/*
+!/offline-assets/README.md
+/runtime/*.tar.gz
+# Credentials never belong in the repository.
+/secrets/
+.env
+*.private.*
+**/authorized_keys
+**/known_hosts
+**/id_rsa*
+**/id_ed25519*

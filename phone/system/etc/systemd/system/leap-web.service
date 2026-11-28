@@ -1,0 +1,25 @@
+[Unit]
+Description=LEAP local-network web remote control
+After=network.target leap-serial.service
+Wants=leap-serial.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=sagit
+WorkingDirectory=/home/sagit/leap_bridge_ws
+ExecStart=/home/sagit/leap_bridge_ws/tools/run_service.sh web
+Environment=ROS_LOCALHOST_ONLY=1
+Environment=ROS_DOMAIN_ID=0
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=2
+KillSignal=SIGINT
+TimeoutStopSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

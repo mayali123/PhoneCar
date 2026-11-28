@@ -1,0 +1,1827 @@
+{
+  "firmware_repository": "https://github.com/czu963889306-dev/leap_ros_mcu_driver",
+  "firmware_commit": "806d2fa02de9085c8ef413f59dc9e421c88d51f5",
+  "messages": {
+    "0": {
+      "crc": 50,
+      "min_length": 9,
+      "max_length": 9,
+      "name": "HEARTBEAT",
+      "fields": {
+        "type": {
+          "type": "B",
+          "count": 0,
+          "offset": 4
+        },
+        "autopilot": {
+          "type": "B",
+          "count": 0,
+          "offset": 5
+        },
+        "base_mode": {
+          "type": "B",
+          "count": 0,
+          "offset": 6
+        },
+        "custom_mode": {
+          "type": "I",
+          "count": 0,
+          "offset": 0
+        },
+        "system_status": {
+          "type": "B",
+          "count": 0,
+          "offset": 7
+        },
+        "mavlink_version": {
+          "type": "B",
+          "count": 0,
+          "offset": 8
+        }
+      }
+    },
+    "1": {
+      "crc": 124,
+      "min_length": 31,
+      "max_length": 43,
+      "name": "SYS_STATUS",
+      "fields": {
+        "load": {
+          "type": "H",
+          "count": 0,
+          "offset": 12
+        },
+        "voltage_battery": {
+          "type": "H",
+          "count": 0,
+          "offset": 14
+        },
+        "current_battery": {
+          "type": "h",
+          "count": 0,
+          "offset": 16
+        },
+        "battery_remaining": {
+          "type": "b",
+          "count": 0,
+          "offset": 30
+        },
+        "drop_rate_comm": {
+          "type": "H",
+          "count": 0,
+          "offset": 18
+        },
+        "errors_comm": {
+          "type": "H",
+          "count": 0,
+          "offset": 20
+        },
+        "errors_count1": {
+          "type": "H",
+          "count": 0,
+          "offset": 22
+        },
+        "errors_count2": {
+          "type": "H",
+          "count": 0,
+          "offset": 24
+        },
+        "errors_count3": {
+          "type": "H",
+          "count": 0,
+          "offset": 26
+        },
+        "errors_count4": {
+          "type": "H",
+          "count": 0,
+          "offset": 28
+        }
+      }
+    },
+    "2": {
+      "crc": 137,
+      "min_length": 12,
+      "max_length": 12
+    },
+    "4": {
+      "crc": 237,
+      "min_length": 14,
+      "max_length": 14
+    },
+    "5": {
+      "crc": 217,
+      "min_length": 28,
+      "max_length": 28
+    },
+    "6": {
+      "crc": 104,
+      "min_length": 3,
+      "max_length": 3
+    },
+    "7": {
+      "crc": 119,
+      "min_length": 32,
+      "max_length": 32
+    },
+    "8": {
+      "crc": 117,
+      "min_length": 36,
+      "max_length": 36
+    },
+    "11": {
+      "crc": 89,
+      "min_length": 6,
+      "max_length": 6
+    },
+    "20": {
+      "crc": 214,
+      "min_length": 20,
+      "max_length": 20
+    },
+    "21": {
+      "crc": 159,
+      "min_length": 2,
+      "max_length": 2
+    },
+    "22": {
+      "crc": 220,
+      "min_length": 25,
+      "max_length": 25
+    },
+    "23": {
+      "crc": 168,
+      "min_length": 23,
+      "max_length": 23
+    },
+    "24": {
+      "crc": 24,
+      "min_length": 30,
+      "max_length": 52
+    },
+    "25": {
+      "crc": 23,
+      "min_length": 101,
+      "max_length": 101
+    },
+    "26": {
+      "crc": 170,
+      "min_length": 22,
+      "max_length": 24,
+      "name": "SCALED_IMU",
+      "fields": {
+        "time_boot_ms": {
+          "type": "I",
+          "count": 0,
+          "offset": 0
+        },
+        "xacc": {
+          "type": "h",
+          "count": 0,
+          "offset": 4
+        },
+        "yacc": {
+          "type": "h",
+          "count": 0,
+          "offset": 6
+        },
+        "zacc": {
+          "type": "h",
+          "count": 0,
+          "offset": 8
+        },
+        "xgyro": {
+          "type": "h",
+          "count": 0,
+          "offset": 10
+        },
+        "ygyro": {
+          "type": "h",
+          "count": 0,
+          "offset": 12
+        },
+        "zgyro": {
+          "type": "h",
+          "count": 0,
+          "offset": 14
+        },
+        "xmag": {
+          "type": "h",
+          "count": 0,
+          "offset": 16
+        },
+        "ymag": {
+          "type": "h",
+          "count": 0,
+          "offset": 18
+        },
+        "zmag": {
+          "type": "h",
+          "count": 0,
+          "offset": 20
+        },
+        "temperature": {
+          "type": "h",
+          "count": 0,
+          "offset": 22
+        }
+      }
+    },
+    "27": {
+      "crc": 144,
+      "min_length": 26,
+      "max_length": 29
+    },
+    "28": {
+      "crc": 67,
+      "min_length": 16,
+      "max_length": 16
+    },
+    "29": {
+      "crc": 115,
+      "min_length": 14,
+      "max_length": 16
+    },
+    "30": {
+      "crc": 39,
+      "min_length": 28,
+      "max_length": 28,
+      "name": "ATTITUDE",
+      "fields": {
+        "time_boot_ms": {
+          "type": "I",
+          "count": 0,
+          "offset": 0
+        },
+        "roll": {
+          "type": "f",
+          "count": 0,
+          "offset": 4
+        },
+        "pitch": {
+          "type": "f",
+          "count": 0,
+          "offset": 8
+        },
+        "yaw": {
+          "type": "f",
+          "count": 0,
+          "offset": 12
+        },
+        "rollspeed": {
+          "type": "f",
+          "count": 0,
+          "offset": 16
+        },
+        "pitchspeed": {
+          "type": "f",
+          "count": 0,
+          "offset": 20
+        },
+        "yawspeed": {
+          "type": "f",
+          "count": 0,
+          "offset": 24
+        }
+      }
+    },
+    "31": {
+      "crc": 246,
+      "min_length": 32,
+      "max_length": 48,
+      "name": "ATTITUDE_QUATERNION",
+      "fields": {
+        "time_boot_ms": {
+          "type": "I",
+          "count": 0,
+          "offset": 0
+        },
+        "q1": {
+          "type": "f",
+          "count": 0,
+          "offset": 4
+        },
+        "q2": {
+          "type": "f",
+          "count": 0,
+          "offset": 8
+        },
+        "q3": {
+          "type": "f",
+          "count": 0,
+          "offset": 12
+        },
+        "q4": {
+          "type": "f",
+          "count": 0,
+          "offset": 16
+        },
+        "rollspeed": {
+          "type": "f",
+          "count": 0,
+          "offset": 20
+        },
+        "pitchspeed": {
+          "type": "f",
+          "count": 0,
+          "offset": 24
+        },
+        "yawspeed": {
+          "type": "f",
+          "count": 0,
+          "offset": 28
+        },
+        "repr_offset_q": {
+          "type": "f",
+          "count": 4,
+          "offset": 32
+        }
+      }
+    },
+    "32": {
+      "crc": 185,
+      "min_length": 28,
+      "max_length": 28
+    },
+    "33": {
+      "crc": 104,
+      "min_length": 28,
+      "max_length": 28
+    },
+    "34": {
+      "crc": 237,
+      "min_length": 22,
+      "max_length": 22
+    },
+    "35": {
+      "crc": 244,
+      "min_length": 22,
+      "max_length": 22
+    },
+    "36": {
+      "crc": 222,
+      "min_length": 21,
+      "max_length": 37
+    },
+    "37": {
+      "crc": 212,
+      "min_length": 6,
+      "max_length": 7
+    },
+    "38": {
+      "crc": 9,
+      "min_length": 6,
+      "max_length": 7
+    },
+    "39": {
+      "crc": 254,
+      "min_length": 37,
+      "max_length": 38
+    },
+    "40": {
+      "crc": 230,
+      "min_length": 4,
+      "max_length": 5
+    },
+    "41": {
+      "crc": 28,
+      "min_length": 4,
+      "max_length": 4
+    },
+    "42": {
+      "crc": 28,
+      "min_length": 2,
+      "max_length": 18
+    },
+    "43": {
+      "crc": 132,
+      "min_length": 2,
+      "max_length": 3
+    },
+    "44": {
+      "crc": 221,
+      "min_length": 4,
+      "max_length": 9
+    },
+    "45": {
+      "crc": 232,
+      "min_length": 2,
+      "max_length": 3
+    },
+    "46": {
+      "crc": 11,
+      "min_length": 2,
+      "max_length": 2
+    },
+    "47": {
+      "crc": 153,
+      "min_length": 3,
+      "max_length": 8
+    },
+    "48": {
+      "crc": 41,
+      "min_length": 13,
+      "max_length": 21
+    },
+    "49": {
+      "crc": 39,
+      "min_length": 12,
+      "max_length": 20
+    },
+    "50": {
+      "crc": 78,
+      "min_length": 37,
+      "max_length": 37
+    },
+    "51": {
+      "crc": 196,
+      "min_length": 4,
+      "max_length": 5
+    },
+    "54": {
+      "crc": 15,
+      "min_length": 27,
+      "max_length": 27
+    },
+    "55": {
+      "crc": 3,
+      "min_length": 25,
+      "max_length": 25
+    },
+    "61": {
+      "crc": 167,
+      "min_length": 72,
+      "max_length": 72
+    },
+    "62": {
+      "crc": 183,
+      "min_length": 26,
+      "max_length": 26
+    },
+    "63": {
+      "crc": 119,
+      "min_length": 181,
+      "max_length": 181
+    },
+    "64": {
+      "crc": 191,
+      "min_length": 225,
+      "max_length": 225
+    },
+    "65": {
+      "crc": 118,
+      "min_length": 42,
+      "max_length": 42
+    },
+    "66": {
+      "crc": 148,
+      "min_length": 6,
+      "max_length": 6
+    },
+    "67": {
+      "crc": 21,
+      "min_length": 4,
+      "max_length": 4
+    },
+    "69": {
+      "crc": 243,
+      "min_length": 11,
+      "max_length": 30
+    },
+    "70": {
+      "crc": 124,
+      "min_length": 18,
+      "max_length": 38
+    },
+    "73": {
+      "crc": 38,
+      "min_length": 37,
+      "max_length": 38
+    },
+    "74": {
+      "crc": 20,
+      "min_length": 20,
+      "max_length": 20
+    },
+    "75": {
+      "crc": 158,
+      "min_length": 35,
+      "max_length": 35
+    },
+    "76": {
+      "crc": 152,
+      "min_length": 33,
+      "max_length": 33
+    },
+    "77": {
+      "crc": 143,
+      "min_length": 3,
+      "max_length": 10
+    },
+    "80": {
+      "crc": 14,
+      "min_length": 4,
+      "max_length": 4
+    },
+    "81": {
+      "crc": 106,
+      "min_length": 22,
+      "max_length": 22
+    },
+    "82": {
+      "crc": 49,
+      "min_length": 39,
+      "max_length": 51
+    },
+    "83": {
+      "crc": 22,
+      "min_length": 37,
+      "max_length": 37
+    },
+    "84": {
+      "crc": 143,
+      "min_length": 53,
+      "max_length": 53
+    },
+    "85": {
+      "crc": 140,
+      "min_length": 51,
+      "max_length": 51
+    },
+    "86": {
+      "crc": 5,
+      "min_length": 53,
+      "max_length": 53
+    },
+    "87": {
+      "crc": 150,
+      "min_length": 51,
+      "max_length": 51
+    },
+    "89": {
+      "crc": 231,
+      "min_length": 28,
+      "max_length": 28
+    },
+    "90": {
+      "crc": 183,
+      "min_length": 56,
+      "max_length": 56
+    },
+    "91": {
+      "crc": 63,
+      "min_length": 42,
+      "max_length": 42
+    },
+    "92": {
+      "crc": 54,
+      "min_length": 33,
+      "max_length": 33
+    },
+    "93": {
+      "crc": 47,
+      "min_length": 81,
+      "max_length": 81
+    },
+    "100": {
+      "crc": 175,
+      "min_length": 26,
+      "max_length": 34
+    },
+    "101": {
+      "crc": 102,
+      "min_length": 32,
+      "max_length": 117
+    },
+    "102": {
+      "crc": 158,
+      "min_length": 32,
+      "max_length": 117
+    },
+    "103": {
+      "crc": 208,
+      "min_length": 20,
+      "max_length": 57
+    },
+    "104": {
+      "crc": 56,
+      "min_length": 32,
+      "max_length": 116
+    },
+    "105": {
+      "crc": 93,
+      "min_length": 62,
+      "max_length": 63
+    },
+    "106": {
+      "crc": 138,
+      "min_length": 44,
+      "max_length": 44
+    },
+    "107": {
+      "crc": 108,
+      "min_length": 64,
+      "max_length": 65
+    },
+    "108": {
+      "crc": 32,
+      "min_length": 84,
+      "max_length": 92
+    },
+    "109": {
+      "crc": 185,
+      "min_length": 9,
+      "max_length": 9
+    },
+    "110": {
+      "crc": 84,
+      "min_length": 254,
+      "max_length": 254
+    },
+    "111": {
+      "crc": 34,
+      "min_length": 16,
+      "max_length": 18
+    },
+    "112": {
+      "crc": 174,
+      "min_length": 12,
+      "max_length": 12
+    },
+    "113": {
+      "crc": 124,
+      "min_length": 36,
+      "max_length": 39
+    },
+    "114": {
+      "crc": 237,
+      "min_length": 44,
+      "max_length": 44
+    },
+    "115": {
+      "crc": 4,
+      "min_length": 64,
+      "max_length": 64
+    },
+    "116": {
+      "crc": 76,
+      "min_length": 22,
+      "max_length": 24
+    },
+    "117": {
+      "crc": 128,
+      "min_length": 6,
+      "max_length": 6
+    },
+    "118": {
+      "crc": 56,
+      "min_length": 14,
+      "max_length": 14
+    },
+    "119": {
+      "crc": 116,
+      "min_length": 12,
+      "max_length": 12
+    },
+    "120": {
+      "crc": 134,
+      "min_length": 97,
+      "max_length": 97
+    },
+    "121": {
+      "crc": 237,
+      "min_length": 2,
+      "max_length": 2
+    },
+    "122": {
+      "crc": 203,
+      "min_length": 2,
+      "max_length": 2
+    },
+    "123": {
+      "crc": 250,
+      "min_length": 113,
+      "max_length": 113
+    },
+    "124": {
+      "crc": 87,
+      "min_length": 35,
+      "max_length": 57
+    },
+    "125": {
+      "crc": 203,
+      "min_length": 6,
+      "max_length": 6
+    },
+    "126": {
+      "crc": 220,
+      "min_length": 79,
+      "max_length": 81
+    },
+    "127": {
+      "crc": 25,
+      "min_length": 35,
+      "max_length": 35
+    },
+    "128": {
+      "crc": 226,
+      "min_length": 35,
+      "max_length": 35
+    },
+    "129": {
+      "crc": 46,
+      "min_length": 22,
+      "max_length": 24
+    },
+    "130": {
+      "crc": 29,
+      "min_length": 13,
+      "max_length": 13
+    },
+    "131": {
+      "crc": 223,
+      "min_length": 255,
+      "max_length": 255
+    },
+    "132": {
+      "crc": 85,
+      "min_length": 14,
+      "max_length": 39,
+      "name": "DISTANCE_SENSOR",
+      "fields": {
+        "time_boot_ms": {
+          "type": "I",
+          "count": 0,
+          "offset": 0
+        },
+        "min_distance": {
+          "type": "H",
+          "count": 0,
+          "offset": 4
+        },
+        "max_distance": {
+          "type": "H",
+          "count": 0,
+          "offset": 6
+        },
+        "current_distance": {
+          "type": "H",
+          "count": 0,
+          "offset": 8
+        },
+        "type": {
+          "type": "B",
+          "count": 0,
+          "offset": 10
+        },
+        "id": {
+          "type": "B",
+          "count": 0,
+          "offset": 11
+        },
+        "orientation": {
+          "type": "B",
+          "count": 0,
+          "offset": 12
+        },
+        "covariance": {
+          "type": "B",
+          "count": 0,
+          "offset": 13
+        },
+        "horizontal_fov": {
+          "type": "f",
+          "count": 0,
+          "offset": 14
+        },
+        "vertical_fov": {
+          "type": "f",
+          "count": 0,
+          "offset": 18
+        },
+        "quaternion": {
+          "type": "f",
+          "count": 4,
+          "offset": 22
+        },
+        "signal_quality": {
+          "type": "B",
+          "count": 0,
+          "offset": 38
+        }
+      }
+    },
+    "133": {
+      "crc": 6,
+      "min_length": 18,
+      "max_length": 18
+    },
+    "134": {
+      "crc": 229,
+      "min_length": 43,
+      "max_length": 43
+    },
+    "135": {
+      "crc": 203,
+      "min_length": 8,
+      "max_length": 8
+    },
+    "136": {
+      "crc": 1,
+      "min_length": 22,
+      "max_length": 22
+    },
+    "137": {
+      "crc": 195,
+      "min_length": 14,
+      "max_length": 16
+    },
+    "138": {
+      "crc": 109,
+      "min_length": 36,
+      "max_length": 120
+    },
+    "139": {
+      "crc": 168,
+      "min_length": 43,
+      "max_length": 43
+    },
+    "140": {
+      "crc": 181,
+      "min_length": 41,
+      "max_length": 41
+    },
+    "141": {
+      "crc": 47,
+      "min_length": 32,
+      "max_length": 32
+    },
+    "142": {
+      "crc": 72,
+      "min_length": 243,
+      "max_length": 243
+    },
+    "143": {
+      "crc": 131,
+      "min_length": 14,
+      "max_length": 16
+    },
+    "144": {
+      "crc": 127,
+      "min_length": 93,
+      "max_length": 93
+    },
+    "146": {
+      "crc": 103,
+      "min_length": 100,
+      "max_length": 100
+    },
+    "147": {
+      "crc": 154,
+      "min_length": 36,
+      "max_length": 54,
+      "name": "BATTERY_STATUS",
+      "fields": {
+        "id": {
+          "type": "B",
+          "count": 0,
+          "offset": 32
+        },
+        "battery_function": {
+          "type": "B",
+          "count": 0,
+          "offset": 33
+        },
+        "type": {
+          "type": "B",
+          "count": 0,
+          "offset": 34
+        },
+        "temperature": {
+          "type": "h",
+          "count": 0,
+          "offset": 8
+        },
+        "voltages": {
+          "type": "H",
+          "count": 10,
+          "offset": 10
+        },
+        "current_battery": {
+          "type": "h",
+          "count": 0,
+          "offset": 30
+        },
+        "current_consumed": {
+          "type": "i",
+          "count": 0,
+          "offset": 0
+        },
+        "energy_consumed": {
+          "type": "i",
+          "count": 0,
+          "offset": 4
+        },
+        "battery_remaining": {
+          "type": "b",
+          "count": 0,
+          "offset": 35
+        },
+        "time_remaining": {
+          "type": "i",
+          "count": 0,
+          "offset": 36
+        },
+        "charge_state": {
+          "type": "B",
+          "count": 0,
+          "offset": 40
+        },
+        "voltages_ext": {
+          "type": "H",
+          "count": 4,
+          "offset": 41
+        },
+        "mode": {
+          "type": "B",
+          "count": 0,
+          "offset": 49
+        },
+        "fault_bitmask": {
+          "type": "I",
+          "count": 0,
+          "offset": 50
+        }
+      }
+    },
+    "148": {
+      "crc": 178,
+      "min_length": 60,
+      "max_length": 78
+    },
+    "149": {
+      "crc": 200,
+      "min_length": 30,
+      "max_length": 60
+    },
+    "150": {
+      "crc": 93,
+      "min_length": 3,
+      "max_length": 3
+    },
+    "162": {
+      "crc": 189,
+      "min_length": 8,
+      "max_length": 9
+    },
+    "192": {
+      "crc": 36,
+      "min_length": 44,
+      "max_length": 54
+    },
+    "225": {
+      "crc": 208,
+      "min_length": 65,
+      "max_length": 73
+    },
+    "230": {
+      "crc": 163,
+      "min_length": 42,
+      "max_length": 42
+    },
+    "231": {
+      "crc": 105,
+      "min_length": 40,
+      "max_length": 40
+    },
+    "232": {
+      "crc": 151,
+      "min_length": 63,
+      "max_length": 65
+    },
+    "233": {
+      "crc": 35,
+      "min_length": 182,
+      "max_length": 182
+    },
+    "234": {
+      "crc": 150,
+      "min_length": 40,
+      "max_length": 40
+    },
+    "235": {
+      "crc": 179,
+      "min_length": 42,
+      "max_length": 42
+    },
+    "241": {
+      "crc": 90,
+      "min_length": 32,
+      "max_length": 32
+    },
+    "242": {
+      "crc": 104,
+      "min_length": 52,
+      "max_length": 60
+    },
+    "243": {
+      "crc": 85,
+      "min_length": 53,
+      "max_length": 61
+    },
+    "244": {
+      "crc": 95,
+      "min_length": 6,
+      "max_length": 6
+    },
+    "245": {
+      "crc": 130,
+      "min_length": 2,
+      "max_length": 2
+    },
+    "246": {
+      "crc": 184,
+      "min_length": 38,
+      "max_length": 38
+    },
+    "247": {
+      "crc": 81,
+      "min_length": 19,
+      "max_length": 19
+    },
+    "248": {
+      "crc": 8,
+      "min_length": 254,
+      "max_length": 254
+    },
+    "249": {
+      "crc": 204,
+      "min_length": 36,
+      "max_length": 36
+    },
+    "250": {
+      "crc": 49,
+      "min_length": 30,
+      "max_length": 30
+    },
+    "251": {
+      "crc": 170,
+      "min_length": 18,
+      "max_length": 18
+    },
+    "252": {
+      "crc": 44,
+      "min_length": 18,
+      "max_length": 18
+    },
+    "253": {
+      "crc": 83,
+      "min_length": 51,
+      "max_length": 54
+    },
+    "254": {
+      "crc": 46,
+      "min_length": 9,
+      "max_length": 9,
+      "name": "DEBUG",
+      "fields": {
+        "time_boot_ms": {
+          "type": "I",
+          "count": 0,
+          "offset": 0
+        },
+        "ind": {
+          "type": "B",
+          "count": 0,
+          "offset": 8
+        },
+        "value": {
+          "type": "f",
+          "count": 0,
+          "offset": 4
+        }
+      }
+    },
+    "256": {
+      "crc": 71,
+      "min_length": 42,
+      "max_length": 42
+    },
+    "257": {
+      "crc": 131,
+      "min_length": 9,
+      "max_length": 9
+    },
+    "258": {
+      "crc": 187,
+      "min_length": 32,
+      "max_length": 232
+    },
+    "259": {
+      "crc": 92,
+      "min_length": 235,
+      "max_length": 237
+    },
+    "260": {
+      "crc": 146,
+      "min_length": 5,
+      "max_length": 14
+    },
+    "261": {
+      "crc": 179,
+      "min_length": 27,
+      "max_length": 61
+    },
+    "262": {
+      "crc": 12,
+      "min_length": 18,
+      "max_length": 23
+    },
+    "263": {
+      "crc": 133,
+      "min_length": 255,
+      "max_length": 255
+    },
+    "264": {
+      "crc": 49,
+      "min_length": 28,
+      "max_length": 32
+    },
+    "265": {
+      "crc": 26,
+      "min_length": 16,
+      "max_length": 20
+    },
+    "266": {
+      "crc": 193,
+      "min_length": 255,
+      "max_length": 255
+    },
+    "267": {
+      "crc": 35,
+      "min_length": 255,
+      "max_length": 255
+    },
+    "268": {
+      "crc": 14,
+      "min_length": 4,
+      "max_length": 4
+    },
+    "269": {
+      "crc": 109,
+      "min_length": 213,
+      "max_length": 215
+    },
+    "270": {
+      "crc": 59,
+      "min_length": 19,
+      "max_length": 20
+    },
+    "271": {
+      "crc": 22,
+      "min_length": 52,
+      "max_length": 53
+    },
+    "275": {
+      "crc": 126,
+      "min_length": 31,
+      "max_length": 32
+    },
+    "276": {
+      "crc": 18,
+      "min_length": 49,
+      "max_length": 50
+    },
+    "277": {
+      "crc": 62,
+      "min_length": 30,
+      "max_length": 30
+    },
+    "280": {
+      "crc": 70,
+      "min_length": 33,
+      "max_length": 33
+    },
+    "281": {
+      "crc": 48,
+      "min_length": 13,
+      "max_length": 13
+    },
+    "282": {
+      "crc": 123,
+      "min_length": 35,
+      "max_length": 35
+    },
+    "283": {
+      "crc": 74,
+      "min_length": 144,
+      "max_length": 149
+    },
+    "284": {
+      "crc": 99,
+      "min_length": 32,
+      "max_length": 32
+    },
+    "285": {
+      "crc": 137,
+      "min_length": 40,
+      "max_length": 49
+    },
+    "286": {
+      "crc": 210,
+      "min_length": 53,
+      "max_length": 57
+    },
+    "287": {
+      "crc": 1,
+      "min_length": 23,
+      "max_length": 23
+    },
+    "288": {
+      "crc": 20,
+      "min_length": 23,
+      "max_length": 23
+    },
+    "290": {
+      "crc": 251,
+      "min_length": 46,
+      "max_length": 46
+    },
+    "291": {
+      "crc": 10,
+      "min_length": 57,
+      "max_length": 57
+    },
+    "295": {
+      "crc": 234,
+      "min_length": 12,
+      "max_length": 12
+    },
+    "296": {
+      "crc": 158,
+      "min_length": 41,
+      "max_length": 41
+    },
+    "299": {
+      "crc": 19,
+      "min_length": 96,
+      "max_length": 98
+    },
+    "300": {
+      "crc": 217,
+      "min_length": 22,
+      "max_length": 22
+    },
+    "301": {
+      "crc": 243,
+      "min_length": 58,
+      "max_length": 58
+    },
+    "310": {
+      "crc": 28,
+      "min_length": 17,
+      "max_length": 17
+    },
+    "311": {
+      "crc": 95,
+      "min_length": 116,
+      "max_length": 116
+    },
+    "320": {
+      "crc": 243,
+      "min_length": 20,
+      "max_length": 20
+    },
+    "321": {
+      "crc": 88,
+      "min_length": 2,
+      "max_length": 2
+    },
+    "322": {
+      "crc": 243,
+      "min_length": 149,
+      "max_length": 149
+    },
+    "323": {
+      "crc": 78,
+      "min_length": 147,
+      "max_length": 147
+    },
+    "324": {
+      "crc": 132,
+      "min_length": 146,
+      "max_length": 146
+    },
+    "330": {
+      "crc": 23,
+      "min_length": 158,
+      "max_length": 167,
+      "name": "OBSTACLE_DISTANCE",
+      "fields": {
+        "time_usec": {
+          "type": "Q",
+          "count": 0,
+          "offset": 0
+        },
+        "sensor_type": {
+          "type": "B",
+          "count": 0,
+          "offset": 156
+        },
+        "distances": {
+          "type": "H",
+          "count": 72,
+          "offset": 8
+        },
+        "increment": {
+          "type": "B",
+          "count": 0,
+          "offset": 157
+        },
+        "min_distance": {
+          "type": "H",
+          "count": 0,
+          "offset": 152
+        },
+        "max_distance": {
+          "type": "H",
+          "count": 0,
+          "offset": 154
+        },
+        "increment_f": {
+          "type": "f",
+          "count": 0,
+          "offset": 158
+        },
+        "angle_offset": {
+          "type": "f",
+          "count": 0,
+          "offset": 162
+        },
+        "frame": {
+          "type": "B",
+          "count": 0,
+          "offset": 166
+        }
+      }
+    },
+    "331": {
+      "crc": 91,
+      "min_length": 230,
+      "max_length": 233,
+      "name": "ODOMETRY",
+      "fields": {
+        "time_usec": {
+          "type": "Q",
+          "count": 0,
+          "offset": 0
+        },
+        "frame_id": {
+          "type": "B",
+          "count": 0,
+          "offset": 228
+        },
+        "child_frame_id": {
+          "type": "B",
+          "count": 0,
+          "offset": 229
+        },
+        "x": {
+          "type": "f",
+          "count": 0,
+          "offset": 8
+        },
+        "y": {
+          "type": "f",
+          "count": 0,
+          "offset": 12
+        },
+        "z": {
+          "type": "f",
+          "count": 0,
+          "offset": 16
+        },
+        "q": {
+          "type": "f",
+          "count": 4,
+          "offset": 20
+        },
+        "vx": {
+          "type": "f",
+          "count": 0,
+          "offset": 36
+        },
+        "vy": {
+          "type": "f",
+          "count": 0,
+          "offset": 40
+        },
+        "vz": {
+          "type": "f",
+          "count": 0,
+          "offset": 44
+        },
+        "rollspeed": {
+          "type": "f",
+          "count": 0,
+          "offset": 48
+        },
+        "pitchspeed": {
+          "type": "f",
+          "count": 0,
+          "offset": 52
+        },
+        "yawspeed": {
+          "type": "f",
+          "count": 0,
+          "offset": 56
+        },
+        "pose_covariance": {
+          "type": "f",
+          "count": 21,
+          "offset": 60
+        },
+        "velocity_covariance": {
+          "type": "f",
+          "count": 21,
+          "offset": 144
+        },
+        "reset_counter": {
+          "type": "B",
+          "count": 0,
+          "offset": 230
+        },
+        "estimator_type": {
+          "type": "B",
+          "count": 0,
+          "offset": 231
+        },
+        "quality": {
+          "type": "b",
+          "count": 0,
+          "offset": 232
+        }
+      }
+    },
+    "332": {
+      "crc": 236,
+      "min_length": 239,
+      "max_length": 239
+    },
+    "333": {
+      "crc": 231,
+      "min_length": 109,
+      "max_length": 109
+    },
+    "334": {
+      "crc": 72,
+      "min_length": 10,
+      "max_length": 10
+    },
+    "335": {
+      "crc": 225,
+      "min_length": 24,
+      "max_length": 24
+    },
+    "336": {
+      "crc": 245,
+      "min_length": 84,
+      "max_length": 84
+    },
+    "339": {
+      "crc": 199,
+      "min_length": 5,
+      "max_length": 5,
+      "name": "RAW_RPM",
+      "fields": {
+        "index": {
+          "type": "B",
+          "count": 0,
+          "offset": 4
+        },
+        "frequency": {
+          "type": "f",
+          "count": 0,
+          "offset": 0
+        }
+      }
+    },
+    "340": {
+      "crc": 99,
+      "min_length": 70,
+      "max_length": 70
+    },
+    "345": {
+      "crc": 209,
+      "min_length": 21,
+      "max_length": 21
+    },
+    "350": {
+      "crc": 232,
+      "min_length": 20,
+      "max_length": 252
+    },
+    "360": {
+      "crc": 11,
+      "min_length": 25,
+      "max_length": 25
+    },
+    "361": {
+      "crc": 93,
+      "min_length": 33,
+      "max_length": 33
+    },
+    "370": {
+      "crc": 75,
+      "min_length": 87,
+      "max_length": 109
+    },
+    "371": {
+      "crc": 10,
+      "min_length": 26,
+      "max_length": 26
+    },
+    "372": {
+      "crc": 26,
+      "min_length": 140,
+      "max_length": 140
+    },
+    "373": {
+      "crc": 117,
+      "min_length": 42,
+      "max_length": 42
+    },
+    "375": {
+      "crc": 251,
+      "min_length": 140,
+      "max_length": 140
+    },
+    "376": {
+      "crc": 199,
+      "min_length": 8,
+      "max_length": 8
+    },
+    "380": {
+      "crc": 232,
+      "min_length": 20,
+      "max_length": 20
+    },
+    "385": {
+      "crc": 147,
+      "min_length": 133,
+      "max_length": 133
+    },
+    "386": {
+      "crc": 132,
+      "min_length": 16,
+      "max_length": 16
+    },
+    "387": {
+      "crc": 4,
+      "min_length": 72,
+      "max_length": 72
+    },
+    "388": {
+      "crc": 8,
+      "min_length": 37,
+      "max_length": 37
+    },
+    "390": {
+      "crc": 156,
+      "min_length": 238,
+      "max_length": 240,
+      "name": "ONBOARD_COMPUTER_STATUS",
+      "fields": {
+        "time_usec": {
+          "type": "Q",
+          "count": 0,
+          "offset": 0
+        },
+        "uptime": {
+          "type": "I",
+          "count": 0,
+          "offset": 8
+        },
+        "type": {
+          "type": "B",
+          "count": 0,
+          "offset": 196
+        },
+        "cpu_cores": {
+          "type": "B",
+          "count": 8,
+          "offset": 197
+        },
+        "cpu_combined": {
+          "type": "B",
+          "count": 10,
+          "offset": 205
+        },
+        "gpu_cores": {
+          "type": "B",
+          "count": 4,
+          "offset": 215
+        },
+        "gpu_combined": {
+          "type": "B",
+          "count": 10,
+          "offset": 219
+        },
+        "temperature_board": {
+          "type": "b",
+          "count": 0,
+          "offset": 229
+        },
+        "temperature_core": {
+          "type": "b",
+          "count": 8,
+          "offset": 230
+        },
+        "fan_speed": {
+          "type": "h",
+          "count": 4,
+          "offset": 188
+        },
+        "ram_usage": {
+          "type": "I",
+          "count": 0,
+          "offset": 12
+        },
+        "ram_total": {
+          "type": "I",
+          "count": 0,
+          "offset": 16
+        },
+        "storage_type": {
+          "type": "I",
+          "count": 4,
+          "offset": 20
+        },
+        "storage_usage": {
+          "type": "I",
+          "count": 4,
+          "offset": 36
+        },
+        "storage_total": {
+          "type": "I",
+          "count": 4,
+          "offset": 52
+        },
+        "link_type": {
+          "type": "I",
+          "count": 6,
+          "offset": 68
+        },
+        "link_tx_rate": {
+          "type": "I",
+          "count": 6,
+          "offset": 92
+        },
+        "link_rx_rate": {
+          "type": "I",
+          "count": 6,
+          "offset": 116
+        },
+        "link_tx_max": {
+          "type": "I",
+          "count": 6,
+          "offset": 140
+        },
+        "link_rx_max": {
+          "type": "I",
+          "count": 6,
+          "offset": 164
+        },
+        "status_flags": {
+          "type": "H",
+          "count": 0,
+          "offset": 238
+        }
+      }
+    },
+    "395": {
+      "crc": 0,
+      "min_length": 212,
+      "max_length": 212
+    },
+    "396": {
+      "crc": 50,
+      "min_length": 160,
+      "max_length": 160
+    },
+    "397": {
+      "crc": 182,
+      "min_length": 108,
+      "max_length": 108
+    },
+    "400": {
+      "crc": 110,
+      "min_length": 254,
+      "max_length": 254
+    },
+    "401": {
+      "crc": 183,
+      "min_length": 6,
+      "max_length": 6
+    },
+    "410": {
+      "crc": 160,
+      "min_length": 53,
+      "max_length": 53
+    },
+    "411": {
+      "crc": 106,
+      "min_length": 3,
+      "max_length": 3
+    },
+    "412": {
+      "crc": 33,
+      "min_length": 6,
+      "max_length": 6
+    },
+    "413": {
+      "crc": 77,
+      "min_length": 7,
+      "max_length": 7
+    },
+    "435": {
+      "crc": 134,
+      "min_length": 46,
+      "max_length": 46
+    },
+    "436": {
+      "crc": 193,
+      "min_length": 9,
+      "max_length": 9
+    },
+    "437": {
+      "crc": 30,
+      "min_length": 1,
+      "max_length": 1
+    },
+    "440": {
+      "crc": 66,
+      "min_length": 35,
+      "max_length": 35
+    },
+    "9000": {
+      "crc": 113,
+      "min_length": 137,
+      "max_length": 137
+    },
+    "9005": {
+      "crc": 117,
+      "min_length": 34,
+      "max_length": 34
+    },
+    "12900": {
+      "crc": 114,
+      "min_length": 44,
+      "max_length": 44
+    },
+    "12901": {
+      "crc": 254,
+      "min_length": 59,
+      "max_length": 59
+    },
+    "12902": {
+      "crc": 140,
+      "min_length": 53,
+      "max_length": 53
+    },
+    "12903": {
+      "crc": 249,
+      "min_length": 46,
+      "max_length": 46
+    },
+    "12904": {
+      "crc": 77,
+      "min_length": 54,
+      "max_length": 54
+    },
+    "12905": {
+      "crc": 49,
+      "min_length": 43,
+      "max_length": 43
+    },
+    "12915": {
+      "crc": 94,
+      "min_length": 249,
+      "max_length": 249
+    },
+    "12918": {
+      "crc": 139,
+      "min_length": 51,
+      "max_length": 51
+    },
+    "12919": {
+      "crc": 7,
+      "min_length": 18,
+      "max_length": 18
+    },
+    "12920": {
+      "crc": 20,
+      "min_length": 5,
+      "max_length": 5
+    }
+  }
+}

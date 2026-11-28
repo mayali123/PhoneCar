@@ -1,0 +1,82 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+Visualization Manager:
+  Class: ''
+  Displays:
+  - Class: rviz_default_plugins/PointCloud2
+    Name: VSLAM visible sparse points
+    Enabled: true
+    Value: true
+    Position Transformer: XYZ
+    Color Transformer: FlatColor
+    Color: 70; 230; 110
+    Alpha: 1
+    Size (Pixels): 3
+    Style: Points
+    Decay Time: 0
+    Topic:
+      Value: /vslam/tracked_points
+      Depth: 1
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+  - Class: rviz_default_plugins/Path
+    Name: VSLAM camera path (arbitrary scale)
+    Enabled: true
+    Value: true
+    Buffer Length: 1
+    Color: 255; 210; 40
+    Alpha: 1
+    Line Style: Lines
+    Line Width: 0.02
+    Pose Style: None
+    Topic:
+      Value: /vslam/path
+      Depth: 1
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+  - Class: rviz_default_plugins/Pose
+    Name: Camera optical axes
+    Enabled: true
+    Value: true
+    Shape: Axes
+    Axes Length: 0.2
+    Axes Radius: 0.01
+    Topic:
+      Value: /vslam/camera_pose
+      Depth: 1
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+  Enabled: true
+  Name: root
+  Global Options:
+    Background Color: 35; 35; 40
+    Fixed Frame: vslam_map
+    Frame Rate: 30
+  Tools:
+  - Class: rviz_default_plugins/Interact
+  - Class: rviz_default_plugins/MoveCamera
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Current View
+      Distance: 5
+      Pitch: 0.4
+      Yaw: 4.0
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 1.5
+      Target Frame: vslam_map
+      Near Clip Distance: 0.01
+Window Geometry:
+  Height: 720
+  Width: 1024
+  Hide Left Dock: false
+  Hide Right Dock: true

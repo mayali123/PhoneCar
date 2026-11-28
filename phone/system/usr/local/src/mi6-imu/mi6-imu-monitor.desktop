@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=小米 6 IMU
+Name[en]=Mi6 IMU Monitor
+Comment=实时查看三轴加速度、角速度和曲线
+Exec=/usr/local/bin/mi6-imu-monitor
+Icon=applications-science
+Terminal=false
+Categories=Science;
+StartupNotify=true
+DBusActivatable=false

@@ -1,0 +1,28 @@
+#!/usr/bin/python3
+# SPDX-License-Identifier: GPL-2.0-only
+"""Read Xiaomi Mi6 real IIO accelerometer / gyroscope values."""
+import argparse,json,math,time,sys
+from pathlib import Path
+p=argparse.ArgumentParser(description=__doc__);p.add_argument('--watch',action='store_true');p.add_argument('--json',action='store_true');p.add_argument('--interval',type=float,default=.2);p.add_argument('--duration',type=float);a=p.parse_args()
+if a.interval<.05:p.error('interval must be at least 0.05 s')
+def sample():
+ out={'monotonic':round(time.monotonic(),3)}
+ for d in Path('/sys/bus/iio/devices').glob('iio:device*'):
+  name=(d/'name').read_text().strip()
+  if name not in ('mi6-smgr-accel','mi6-smgr-gyro'):continue
+  prefix='accel'if name.endswith('accel')else'anglvel';scale=float((d/f'in_{prefix}_scale').read_text())
+  values=[int((d/f'in_{prefix}_{ax}_raw').read_text())*scale for ax in 'xyz']
+  out[prefix]=[round(v,5)for v in values]
+ if 'accel'not in out or'anglvel'not in out:raise RuntimeError('IMU unavailable: real SLPI SMGR IIO devices were not found')
+ out['accel_magnitude']=round(math.sqrt(sum(v*v for v in out['accel'])),4)
+ return out
+end=time.monotonic()+a.duration if a.duration else float('inf')
+try:
+ while True:
+  started=time.monotonic();v=sample()
+  if a.json:print(json.dumps(v),flush=True)
+  else:print('Accel m/s²: % .3f % .3f % .3f | |a| %.3f | Gyro rad/s: % .3f % .3f % .3f'%(*v['accel'],v['accel_magnitude'],*v['anglvel']),flush=True)
+  if not a.watch or time.monotonic()>=end:break
+  time.sleep(max(0,a.interval-(time.monotonic()-started)))
+except KeyboardInterrupt:pass
+except (OSError,RuntimeError)as e:print(str(e),file=sys.stderr);raise SystemExit(1)

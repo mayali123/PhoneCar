@@ -1,0 +1,20 @@
+#!/bin/sh
+set -eu
+# Explicit ordering also handles a sensor waiting for its CCI controller.
+modprobe i2c-qcom-cci
+modprobe ak7371
+modprobe imx386
+modprobe qcom-camss
+# Adapter numbers are dynamic when additional I2C controllers are enabled.
+sensor=
+for device in /sys/bus/i2c/drivers/imx386/*-001a; do
+    if test -L "$device/driver"; then
+        test -z "$sensor"
+        sensor=$device
+    fi
+done
+test -n "$sensor"
+address=${sensor##*/}
+bus=${address%-001a}
+test -L "/sys/bus/i2c/drivers/ak7371/$bus-000c/driver"
+test -c /dev/media0

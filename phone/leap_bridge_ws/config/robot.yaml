@@ -1,0 +1,21 @@
+# Shared limits; ROS nodes read only the parameters they declare.
+/**:
+  ros__parameters:
+    max_linear: 0.15
+    max_angular: 0.6
+leap_serial_bridge:
+  ros__parameters:
+    device: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0
+    baud: 460800
+    enable_control: true
+    command_timeout: 0.5
+    control_telemetry_timeout: 0.5
+    reconnect_seconds: 2.0
+    stale_seconds: 2.0
+    publish_odom_tf: true
+leap_web_control:
+  ros__parameters:
+    bind: 0.0.0.0
+    port: 8080
+    web_timeout: 0.3
+    status_timeout: 0.4

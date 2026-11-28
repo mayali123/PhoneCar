@@ -1,0 +1,13 @@
+{
+  "upstream": "https://gitlab.com/msm8996-mainline/sns-reg",
+  "commit": "4d238e5f0baba3fb77456fe2bffbf8e8f18a71a0",
+  "license": "GPL-3.0-or-later",
+  "local_changes": [
+    "bounds and SNS failure responses",
+    "binary group reads",
+    "volatile group writeback",
+    "additional binary map 2691 3050 confirmed against actual SLPI writes",
+    "RGB group 1080 at 0x3600 inferred from original NV shape; supplying it unblocks actual SMGR initialization"
+  ],
+  "private_factory_data_included": false
+}

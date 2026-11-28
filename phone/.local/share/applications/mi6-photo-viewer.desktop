@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=小米 6 照片
+Comment=查看相机照片
+Icon=image-x-generic
+Terminal=false
+Exec=/usr/bin/python3 "/home/sagit/.local/lib/mi6-camera/mi6-photo-viewer.py" %U
+MimeType=image/jpeg;image/png;
+Categories=Graphics;Photography;

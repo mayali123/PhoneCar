@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=小米 6 相机
+Comment=后置 IMX386 拍照与自动对焦
+Exec=/usr/bin/python3 /usr/local/lib/mi6-camera/mi6-camera.py
+Icon=camera-photo
+Terminal=false
+Categories=Graphics;Photography;

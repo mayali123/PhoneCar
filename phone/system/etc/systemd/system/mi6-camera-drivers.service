@@ -1,0 +1,13 @@
+[Unit]
+Description=Xiaomi Mi6 rear camera and lens drivers
+After=local-fs.target systemd-modules-load.service
+Before=gdm.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/mi6-camera-drivers
+RemainAfterExit=yes
+TimeoutStartSec=20
+
+[Install]
+WantedBy=multi-user.target

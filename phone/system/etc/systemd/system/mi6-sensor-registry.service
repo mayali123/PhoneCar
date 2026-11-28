@@ -1,0 +1,17 @@
+[Unit]
+Description=Xiaomi Mi6 original sensor registry over QRTR
+After=qrtr-ns.service
+Before=mi6-imu.service
+
+[Service]
+Type=simple
+UMask=0077
+StateDirectory=mi6-imu
+StateDirectoryMode=0700
+ExecStartPre=/usr/local/lib/mi6-imu/prepare-registry.py
+ExecStart=/usr/local/lib/mi6-imu/sns-reg --binary /var/lib/mi6-imu/registry.bin
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
