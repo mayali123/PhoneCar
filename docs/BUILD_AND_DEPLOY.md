@@ -94,6 +94,13 @@ ln -sfn "$HOME/vslam/src/ORB_SLAM3-clang" ~/vslam/active-project
 
 相机输入、真实标定和限制见 `phone/vslam/README.txt`。新的运行输出留在手机，不进入 Git。
 
+## DELTA 2C 独立雷达工具
+
+源码在 `lidar/delta2c/`，包含接收端和电脑可视化窗口。电脑在组件目录创建 `.venv` 并安装 `requirements.txt`，
+再从仓库根目录运行 `./phonecar.sh lidar --demo` 或 `./phonecar.sh lidar --config lidar/delta2c/config.json`。
+手机端只需 Python 3 和 psmisc，无需安装 Qt/ROS；仓库位于 `~/PhoneCar` 时，SSH 配置 `remote_dir` 为 `PhoneCar/lidar/delta2c`。
+按组件模板填写现场接线状态和串口路径，配置与抓包不进入 Git。完整安装、采集、重放和排查命令见 [雷达说明](../lidar/delta2c/README.md)。
+
 ## 运行文件恢复范围
 
 `runtime/phone-runtime-arm64.tar.gz` 的原始路径前缀为 `runtime/`：

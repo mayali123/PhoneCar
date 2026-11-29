@@ -18,5 +18,21 @@
     }
   ],
   "removed_nonfunctional_dangling_package_doc_link": "tools/rviz-remote/gtk-vnc/usr/share/doc/python3-gi-cairo/changelog.Debian.gz",
-  "photo_viewer_coverage_added": true
+  "photo_viewer_coverage_added": true,
+  "delta2c_integration": {
+    "date": "2026-11-29",
+    "path": "lidar/delta2c",
+    "tests_passed": 20,
+    "gui_tests_included": true,
+    "python": "3.10.12",
+    "pyside6": "6.9.2",
+    "entrypoint": "phonecar.sh lidar",
+    "shell_syntax_and_help_passed": true,
+    "relative_config_launcher_regression_passed": true,
+    "physical_serial_opened": false,
+    "vehicle_motion_commands_sent": false,
+    "remote_ci_run": false,
+    "independent_git_or_private_runtime_included": false,
+    "source_map_phone_export_baseline_preserved": true
+  }
 }

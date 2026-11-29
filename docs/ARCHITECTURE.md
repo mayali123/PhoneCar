@@ -21,5 +21,9 @@ ORB-SLAM3 读取单个采集进程的最新图像，`ros_pose.py` 发布位姿�
 `phone/system` 中的 IMU 是手机自身传感器工具；小车 `/imu` 来自底盘串口，两者不能当成同一个传感器。
 本包没有新增传感器融合、改频率或声称完成相机/IMU 时空标定。
 
+`lidar/delta2c` 是独立 DELTA 2C PRO 调试链路：雷达 TX → USB 转 TTL RX → Linux/Ubuntu 手机被动接收 → 本地或 SSH NDJSON → 电脑 Qt 二维点云。
+保留原始字节、校验和与时间日志。它不发布 ROS `/scan`、不控制电机、不发送小车指令，也未接入现有 Cartographer 链路。
+模拟演示带有明确标识，不作为硬件验收。入口为 `./phonecar.sh lidar`，组件说明涵盖接线、配置与测试。
+
 `leap-ap` 历史源码保留供维护，实机当前 disabled，本次不启用 AP；默认通过现有 Wi-Fi 访问。
 网页遥控无独立账户登录，请只在受信任的局域网使用；没有为公网部署做验收。

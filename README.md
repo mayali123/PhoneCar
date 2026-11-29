@@ -3,6 +3,7 @@
 从 **2026-11-29 实际运行的小米 6** 导出的程序、参数、服务和构建源码。
 包括串口协议与传感器接收、网页遥控、优化过的 Cartographer 建图、录包/回放、
 手机本机 RViz2、电脑远程 RViz2、ESP32 相机和 ORB-SLAM3 单目 VSLAM。
+另包含 DELTA 2C PRO 独立串口诊断、离线分析和实时二维点云查看器。
 
 手机保持当前 R7 Ubuntu 22.04 / ROS 2 Humble。此仓库不是刷机镜像，不会清空用户数据。
 内核、设备树和内核驱动继续在 [R7 仓库](https://github.com/mayali123/sagit_xiaomi6_Ubuntu22) 维护。
@@ -33,6 +34,19 @@ cd ~/桌面/PhoneCar
 VSLAM：手机执行 `cd ~/vslam && ./manage.sh start 相机IP`；
 结束用 `./manage.sh save-stop`。详见 [相机与 VSLAM](phone/vslam/README.txt)。
 
+DELTA 2C 雷达点云（电脑）：
+
+```bash
+python3 -m venv lidar/delta2c/.venv
+lidar/delta2c/.venv/bin/python -m pip install -r lidar/delta2c/requirements.txt
+./phonecar.sh lidar --demo
+# 实际串口/SSH 配置见组件说明，演示不访问硬件
+# ./phonecar.sh lidar --config lidar/delta2c/config.json
+```
+
+[雷达工具完整说明](lidar/delta2c/README.md)。支持本地串口或 SSH 接收，不会启动小车运动或建图；
+测距精度和方向仍需实物核验。
+
 ## 目录
 
 | 路径 | 内容 |
@@ -43,6 +57,7 @@ VSLAM：手机执行 `cd ~/vslam && ./manage.sh start 相机IP`；
 | `phone/leap_bag_tools` | 离线数据检查、轨迹导出、建图参数评估工具 |
 | `phone/vslam` | 相机流、标定、ROS 位姿、实际选用 ORB-SLAM3-clang 与 Pangolin 源码 |
 | `scripts` | 电脑 RViz 显示、鼠标/缩放优化、相机发现、自定义视图插件源码 |
+| `lidar/delta2c` | DELTA 2C PRO 采集、协议解析、实时点云、合成演示和测试 |
 | `phone/system` | 实机 IMU/相机用户态工具、服务与 udev 配置；内核仍归 R7 仓库 |
 | `environment` | 实机软件版本与平台代码引用 |
 | `offline-assets`, `runtime` | 词袋及必要运行文件，随完整交接包提供，Git 忽略大文件 |

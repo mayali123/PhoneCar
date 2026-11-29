@@ -1,0 +1,11 @@
+{
+  "electronics_supply_voltage_v": "unknown",
+  "motor_supply_voltage_v": "unknown",
+  "power_sources": "unknown",
+  "motor_rotating": "unknown",
+  "voltage_measurement_method": "unknown",
+  "tx_to_rx_confirmed": false,
+  "common_ground_including_adapter": false,
+  "adapter_rx_voltage_compatibility": "unknown",
+  "adapter_tx_dtr_rts_disconnected": false
+}

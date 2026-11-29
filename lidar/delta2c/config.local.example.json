@@ -1,0 +1,6 @@
+{
+  "mode": "local",
+  "serial_port": "auto",
+  "physical_json": "physical_state.json",
+  "output_dir": "runs"
+}

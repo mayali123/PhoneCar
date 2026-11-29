@@ -1,0 +1,25 @@
+name: DELTA 2C tests
+on:
+  push:
+    paths: ['lidar/delta2c/**', '.github/workflows/delta2c-tests.yml', 'phonecar.sh']
+  pull_request:
+    paths: ['lidar/delta2c/**', '.github/workflows/delta2c-tests.yml', 'phonecar.sh']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.12']
+    defaults:
+      run:
+        working-directory: lidar/delta2c
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: sudo apt-get update && sudo apt-get install -y psmisc
+      - run: python -m unittest discover -s tests -v

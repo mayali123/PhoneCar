@@ -1,0 +1,34 @@
+# Local environments and caches
+.venv/
+.plot-venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+
+# User configuration, device identities, credentials and runtime captures
+config.json
+config.*.local.json
+physical_state.json
+.ssh/
+secrets/
+runs/
+*.log
+*.bin
+*.jsonl
+*.zip
+*.tar
+*.gz
+*.pem
+*.key
+known_hosts*
+id_rsa*
+id_ed25519*
+
+# Build outputs
+dist/
+build/
+*.egg-info/

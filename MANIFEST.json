@@ -1,7 +1,12 @@
 {
   "created_date": "2026-11-29",
-  "scope": "PhoneCar application source and selected offline assets/runtime, not a complete phone image",
+  "scope": "PhoneCar application source, DELTA 2C diagnostic tools and selected offline assets/runtime; not a complete phone image",
   "files": {
+    ".github/workflows/delta2c-tests.yml": {
+      "type": "file",
+      "bytes": 721,
+      "sha256": "d57d6d2f7d0f531bb376d562885feca3c1a82fd85bc6496bb7a79a7fd26fe3dd"
+    },
     ".gitignore": {
       "type": "file",
       "bytes": 499,
@@ -9,8 +14,8 @@
     },
     "README.md": {
       "type": "file",
-      "bytes": 2948,
-      "sha256": "41cbe324037ef6ee1e8e36bb0c4f6e076f67a1f3bc67653fc55afba7617d999d"
+      "bytes": 3620,
+      "sha256": "18ed8ea4f9f972fe74ff47bd7fdaeef41860f58270bdeada91681a49101c7bd2"
     },
     "SOURCE_MAP.json": {
       "type": "file",
@@ -19,28 +24,28 @@
     },
     "THIRD_PARTY.md": {
       "type": "file",
-      "bytes": 985,
-      "sha256": "1d4db8dab846a5d9004ff49e16b6d1f631e2ac4ed7f6c9e7457ee72d000ef9d2"
+      "bytes": 1203,
+      "sha256": "cc840aa1a6afc815193c8b64a4637e89113b65e6e2da8d14a6c89b10fbd6b568"
     },
     "VALIDATION.json": {
       "type": "file",
-      "bytes": 850,
-      "sha256": "f488a1b9af64a0772ac8fde6651ab7e9b192742bd2182115f1214ce4f8c7c12b"
+      "bytes": 1400,
+      "sha256": "d0448f36e5a4fdf425845bd5670da7254ec692a231c32c8d9c8f3ee6e482b72e"
     },
     "VALIDATION.md": {
       "type": "file",
-      "bytes": 1581,
-      "sha256": "8aef5cc8c24cb018cbe46e4af343ad61ef0e72253023e1cfb4036e9364c3b0b7"
+      "bytes": 2607,
+      "sha256": "adbb8ea25ae022d0d4205a18dec36547960750d3960d5bd852f5c075cd8357bd"
     },
     "docs/ARCHITECTURE.md": {
       "type": "file",
-      "bytes": 1985,
-      "sha256": "2462dbeb16a8c272b64bff5ab1b1815cbf731dd62eefc7214104b05ce249361e"
+      "bytes": 2456,
+      "sha256": "57b407c31f6d214a589df5673b4f14a5ecf6a1d82672dff224810541d121245e"
     },
     "docs/BUILD_AND_DEPLOY.md": {
       "type": "file",
-      "bytes": 5546,
-      "sha256": "4cd3d230d358c80b8351d05793168226493cf2ce3794afcb86fefa28460af849"
+      "bytes": 6170,
+      "sha256": "8ec3e3d9efda66bae737ff93dc0e10aa53ee71c91c1fdb35557b4ee3a8d3e62f"
     },
     "docs/GIT_WORKFLOW.md": {
       "type": "file",
@@ -86,6 +91,166 @@
       "type": "file",
       "bytes": 89307,
       "sha256": "d1aa432bf417fb48c232397a70261ce6b591e1686fe2a1da065ab7472eb8d70c"
+    },
+    "lidar/delta2c/.gitignore": {
+      "type": "file",
+      "bytes": 393,
+      "sha256": "325daa7c55335aee588a04af796e85d50a119fb8374857f192ca74eb7e5f90ef"
+    },
+    "lidar/delta2c/README.md": {
+      "type": "file",
+      "bytes": 8645,
+      "sha256": "a1bf7e3c6c60244d804dd57584576b24a295ade80979d211538f710a108fc7eb"
+    },
+    "lidar/delta2c/SOURCE_MANIFEST.sha256": {
+      "type": "file",
+      "bytes": 2736,
+      "sha256": "13c0c11c3dae2150049eac62a284c8c57e6fd94c17556d4a69fcfebac9097bf5"
+    },
+    "lidar/delta2c/config.example.json": {
+      "type": "file",
+      "bytes": 345,
+      "sha256": "fcfa33f928578f433436610f89042469a031d7fbe2452de2106be3255840e181"
+    },
+    "lidar/delta2c/config.local.example.json": {
+      "type": "file",
+      "bytes": 113,
+      "sha256": "0912ddac26ca708a8adae207f734e7ecf19cdacd96a414b7543a4c3f98c5f948"
+    },
+    "lidar/delta2c/docs/HARDWARE.md": {
+      "type": "file",
+      "bytes": 2379,
+      "sha256": "aa0e0c36f78d8afb9e8dc42b2512eeb4f5b9c346cf5879e70c056a9b8fec7375"
+    },
+    "lidar/delta2c/docs/PROTOCOL.md": {
+      "type": "file",
+      "bytes": 2485,
+      "sha256": "93d5f7a601d92d83119b114f69d4a73c20abd8582fb8eac4c9d6b0040bfd74fd"
+    },
+    "lidar/delta2c/docs/SOURCES.md": {
+      "type": "file",
+      "bytes": 1144,
+      "sha256": "7f55ae4931cefc069492c84dcc3e2783a554d11b82188faf877e14de690a4252"
+    },
+    "lidar/delta2c/docs/VALIDATION.md": {
+      "type": "file",
+      "bytes": 2354,
+      "sha256": "9db60cf138dfccbf13ef49232668fbd0afd7581b2cb2dbb525b662e020892df6"
+    },
+    "lidar/delta2c/docs/demo-viewer.png": {
+      "type": "file",
+      "bytes": 107447,
+      "sha256": "0f1e580155766408f17d55ae4d00b42e1b4465964149d200c6ca7fd24bf53980"
+    },
+    "lidar/delta2c/examples/make_synthetic_capture.py": {
+      "type": "file",
+      "bytes": 2086,
+      "sha256": "713a192365e7273687a16376932ef58dd6dbb983f8d39f03514c1b19593b3bf3"
+    },
+    "lidar/delta2c/physical_state.example.json": {
+      "type": "file",
+      "bytes": 359,
+      "sha256": "55bb5aa03b3b1e3c4a960a8a3a1a272c367130e1cf272df8f392fc4ab56c828a"
+    },
+    "lidar/delta2c/requirements-plot.txt": {
+      "type": "file",
+      "bytes": 19,
+      "sha256": "be923c642695914a2c78b1fe8cd465496994e45d41c89ae86b5962883f01eb27"
+    },
+    "lidar/delta2c/requirements-viewer.txt": {
+      "type": "file",
+      "bytes": 16,
+      "sha256": "6c59e1190d49887d68f2f81e6fa8f37d00451b3c1a9f5f30656e8e0e280e22dd"
+    },
+    "lidar/delta2c/requirements.txt": {
+      "type": "file",
+      "bytes": 52,
+      "sha256": "e8a6f1994dc4b7a5efc5b9b9f1c8601d41a5068f18623a2a423b8ac17270a8bd"
+    },
+    "lidar/delta2c/start_live_view.sh": {
+      "type": "file",
+      "bytes": 355,
+      "sha256": "da3493825ef87edaef0f2846da32d613aa7a31f17d2eb91cd8859db3a34ea2e7"
+    },
+    "lidar/delta2c/tests/test_capture.py": {
+      "type": "file",
+      "bytes": 2900,
+      "sha256": "840c8370ded5f69f8aa1336712a3e94c0b73487dbbb72206a2e07a6a08a207f6"
+    },
+    "lidar/delta2c/tests/test_demo.py": {
+      "type": "file",
+      "bytes": 2283,
+      "sha256": "ed9c8ff61a2160b6d18c292832e59deef795cca6e0673f40804c8314193b493f"
+    },
+    "lidar/delta2c/tests/test_live.py": {
+      "type": "file",
+      "bytes": 4682,
+      "sha256": "06a9283dd22c109256415788092bacc02e5ca446894a18a6eeb3d36cd5a7acc8"
+    },
+    "lidar/delta2c/tests/test_protocol.py": {
+      "type": "file",
+      "bytes": 3092,
+      "sha256": "e7b4e71658dd5d572a26db451b35f709ec4b8237b4c9cc3b5ce0db40a00601a3"
+    },
+    "lidar/delta2c/tests/test_settings.py": {
+      "type": "file",
+      "bytes": 3981,
+      "sha256": "c2f68b0bfd652e5910807c45e141e85fef2a63fa5bab9837c26a5f44e734bf8a"
+    },
+    "lidar/delta2c/tests/test_viewer.py": {
+      "type": "file",
+      "bytes": 2494,
+      "sha256": "dad98c901c7f8fe95b1f82ed85b6ff66ceb87ffa025becc3b480e7e31b4ff487"
+    },
+    "lidar/delta2c/tools/delta2c_analyze.py": {
+      "type": "file",
+      "bytes": 7390,
+      "sha256": "99bd1805df9570d9bb2c9262aba0974f0b3353039e7a38bc5d541c9380e4d0ee"
+    },
+    "lidar/delta2c/tools/delta2c_capture.py": {
+      "type": "file",
+      "bytes": 6752,
+      "sha256": "35ea55197285b71ea9ad899f42b93a8157bdefb89fd17071c78791a48643aa32"
+    },
+    "lidar/delta2c/tools/delta2c_demo_stream.py": {
+      "type": "file",
+      "bytes": 2543,
+      "sha256": "07d31eed10fcf7d67a0d35bb888b644ab991bdf73b8c71e704ff04de78cf862f"
+    },
+    "lidar/delta2c/tools/delta2c_launch.py": {
+      "type": "file",
+      "bytes": 1123,
+      "sha256": "11bca0a1fc89cd4789929baaea17b53d77d99beb0896e406985f80bd18a2d882"
+    },
+    "lidar/delta2c/tools/delta2c_live_stream.py": {
+      "type": "file",
+      "bytes": 10391,
+      "sha256": "4c96745853471d52fae6ebee44e21c2fc20fa74942ca020da5bdf9927b6ce56f"
+    },
+    "lidar/delta2c/tools/delta2c_live_view.py": {
+      "type": "file",
+      "bytes": 19437,
+      "sha256": "8a215ceeabd89a427a1188d0791a02a31c9381c32c2a649626db7dc1a451801b"
+    },
+    "lidar/delta2c/tools/delta2c_ports.py": {
+      "type": "file",
+      "bytes": 399,
+      "sha256": "289681b7fbdbdf6ba227f6a1b9d76ffac255884a2497b1ab9b6ff90f9b002218"
+    },
+    "lidar/delta2c/tools/delta2c_preflight.py": {
+      "type": "file",
+      "bytes": 2350,
+      "sha256": "a028d95613ef80275982ac16cef92251cc109e82093fb79c5892c1ca2740f820"
+    },
+    "lidar/delta2c/tools/delta2c_protocol.py": {
+      "type": "file",
+      "bytes": 5835,
+      "sha256": "027df231d87fdbcbccd0f8363cfdbbf4472fd4288e0f639462e86a7ae6239b57"
+    },
+    "lidar/delta2c/tools/delta2c_settings.py": {
+      "type": "file",
+      "bytes": 4612,
+      "sha256": "0c968a5e52be7d9cc54dad7c9b7f745ec023e29dc366a7d8eaa4916e33fdc185"
     },
     "offline-assets/ORBvoc.txt.tar.gz": {
       "type": "file",
@@ -842,6 +1007,51 @@
       "bytes": 9829,
       "sha256": "93cf92b5b1bca0030bbd79c9396b24afd7ec81117820d14fbdd813b91c200955"
     },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/EuRoC.yaml": {
+      "type": "file",
+      "bytes": 2560,
+      "sha256": "e046783377b858fedd84eb286ce25ea41958fde43a7578b70f8e9b39228f40ec"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/RealSense_D435i.yaml": {
+      "type": "file",
+      "bytes": 2458,
+      "sha256": "5516796616ff6778bfb1fc40d9245bceba4f2105192cbed2848d3203cecbdde2"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/RealSense_T265.yaml": {
+      "type": "file",
+      "bytes": 2775,
+      "sha256": "6dd2a064aa9c8844a7004bb59c481137bbdb5245ba30de69bde734b393950e92"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/TUM-VI.yaml": {
+      "type": "file",
+      "bytes": 2788,
+      "sha256": "2a32cf68bde86da4eecc6e583c48ea0146738f8719dcc184a15143f22f04d052"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/TUM-VI_far.yaml": {
+      "type": "file",
+      "bytes": 2960,
+      "sha256": "941990cd3ec2457625b7c88603ff88aaab9cb22ae6397aa09efdaba574fabfd0"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/mono_inertial_euroc.cc": {
+      "type": "file",
+      "bytes": 10220,
+      "sha256": "764e8402efeb1525fa5484ed0dbcf5ac5783c455817814eadfcf3fa990456d61"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/mono_inertial_realsense_D435i.cc": {
+      "type": "file",
+      "bytes": 16420,
+      "sha256": "cef5de2144720ff3e9558f659e370a8f66d97f58c37449f99cb3d68356891607"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/mono_inertial_realsense_t265.cc": {
+      "type": "file",
+      "bytes": 14186,
+      "sha256": "ca06fd4033f6c9528c9e13c00d4c27bc9444df6f14210b594431aa06f4b43d61"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/mono_inertial_tum_vi.cc": {
+      "type": "file",
+      "bytes": 11629,
+      "sha256": "c64963e341ce85640b0af5c961385e9d22dc6ae60484310e1a92a60ab1f16eab"
+    },
     "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular/EuRoC.yaml": {
       "type": "file",
       "bytes": 2625,
@@ -927,55 +1137,20 @@
       "bytes": 7978,
       "sha256": "1f369be4ec06214831c69c70e616d98a5f90a76afc3ccc6de1a560e52666ef60"
     },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/EuRoC.yaml": {
-      "type": "file",
-      "bytes": 2560,
-      "sha256": "e046783377b858fedd84eb286ce25ea41958fde43a7578b70f8e9b39228f40ec"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/RealSense_D435i.yaml": {
-      "type": "file",
-      "bytes": 2458,
-      "sha256": "5516796616ff6778bfb1fc40d9245bceba4f2105192cbed2848d3203cecbdde2"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/RealSense_T265.yaml": {
-      "type": "file",
-      "bytes": 2775,
-      "sha256": "6dd2a064aa9c8844a7004bb59c481137bbdb5245ba30de69bde734b393950e92"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/TUM-VI.yaml": {
-      "type": "file",
-      "bytes": 2788,
-      "sha256": "2a32cf68bde86da4eecc6e583c48ea0146738f8719dcc184a15143f22f04d052"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/TUM-VI_far.yaml": {
-      "type": "file",
-      "bytes": 2960,
-      "sha256": "941990cd3ec2457625b7c88603ff88aaab9cb22ae6397aa09efdaba574fabfd0"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/mono_inertial_euroc.cc": {
-      "type": "file",
-      "bytes": 10220,
-      "sha256": "764e8402efeb1525fa5484ed0dbcf5ac5783c455817814eadfcf3fa990456d61"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/mono_inertial_realsense_D435i.cc": {
-      "type": "file",
-      "bytes": 16420,
-      "sha256": "cef5de2144720ff3e9558f659e370a8f66d97f58c37449f99cb3d68356891607"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/mono_inertial_realsense_t265.cc": {
-      "type": "file",
-      "bytes": 14186,
-      "sha256": "ca06fd4033f6c9528c9e13c00d4c27bc9444df6f14210b594431aa06f4b43d61"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Monocular-Inertial/mono_inertial_tum_vi.cc": {
-      "type": "file",
-      "bytes": 11629,
-      "sha256": "c64963e341ce85640b0af5c961385e9d22dc6ae60484310e1a92a60ab1f16eab"
-    },
     "phone/vslam/src/ORB_SLAM3-clang/Examples/REAMDME.md": {
       "type": "file",
       "bytes": 130,
       "sha256": "e38a8bc46d0b938d236d8a93e35b18bf70e8cbb00947f4f8bc679792036189c6"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/RGB-D-Inertial/RealSense_D435i.yaml": {
+      "type": "file",
+      "bytes": 2655,
+      "sha256": "ec2edf111bbe58f9b599f5596881aa26e82b23733d256bbfac8d2b62204985b5"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/RGB-D-Inertial/rgbd_inertial_realsense_D435i.cc": {
+      "type": "file",
+      "bytes": 19868,
+      "sha256": "aad52bec6c07eca9f84dd07c4d1836add26095a94ef47a0ce3a1c2381bd7156f"
     },
     "phone/vslam/src/ORB_SLAM3-clang/Examples/RGB-D/RealSense_D435i.yaml": {
       "type": "file",
@@ -1007,15 +1182,50 @@
       "bytes": 5758,
       "sha256": "5f69d96ccde9efa1e496c70508c0fb7cc054a59ffb90b8967df8c122d3be27c7"
     },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/RGB-D-Inertial/RealSense_D435i.yaml": {
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/EuRoC.yaml": {
       "type": "file",
-      "bytes": 2655,
-      "sha256": "ec2edf111bbe58f9b599f5596881aa26e82b23733d256bbfac8d2b62204985b5"
+      "bytes": 3746,
+      "sha256": "299add56d7b997d60d67e4257efe79177ef797cd5dc1ad0163c8e00313ed47d3"
     },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/RGB-D-Inertial/rgbd_inertial_realsense_D435i.cc": {
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/RealSense_D435i.yaml": {
       "type": "file",
-      "bytes": 19868,
-      "sha256": "aad52bec6c07eca9f84dd07c4d1836add26095a94ef47a0ce3a1c2381bd7156f"
+      "bytes": 2461,
+      "sha256": "b8d3eb11da5c201ca3322d6b780716185017e2f445607618f1ad50f0aea1deb4"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/RealSense_T265.yaml": {
+      "type": "file",
+      "bytes": 3901,
+      "sha256": "520c0f62a9010a8f68aaa406345c26133e43005d153c66ebcb314d17ed3ccc6d"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/TUM-VI.yaml": {
+      "type": "file",
+      "bytes": 3900,
+      "sha256": "c725dbfdbfaeae549e1c398b3efc2a4828cb588efc81925acb9a1589f552010a"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/TUM-VI_far.yaml": {
+      "type": "file",
+      "bytes": 4184,
+      "sha256": "23d9290f7c9dcf212980cd8ce425f429beff19a1189031be6407a740161499d1"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/stereo_inertial_euroc.cc": {
+      "type": "file",
+      "bytes": 9992,
+      "sha256": "652979ce9058c9a8cd319710a0578174d2f8117ed186133243f356d291b00b69"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/stereo_inertial_realsense_D435i.cc": {
+      "type": "file",
+      "bytes": 18202,
+      "sha256": "b03a2c6ca6ad3d5d729a6afd22a2efad1e4f6500ed2fee7885b4e3fa607e66af"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/stereo_inertial_realsense_t265.cc": {
+      "type": "file",
+      "bytes": 12929,
+      "sha256": "66ada3f3851800ca2b8a80a46e6b913253e4cdf52e9d21cde0e8346fedb816b6"
+    },
+    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/stereo_inertial_tum_vi.cc": {
+      "type": "file",
+      "bytes": 12435,
+      "sha256": "b99400d58c8ef8499732bd47cb141d529a5d818e257a5d2b3352059922558471"
     },
     "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo/EuRoC.yaml": {
       "type": "file",
@@ -1076,51 +1286,6 @@
       "type": "file",
       "bytes": 10001,
       "sha256": "42536f12d0fa9fa6b279b991569037f264db9eb154deefd97c9d75b2d5979373"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/EuRoC.yaml": {
-      "type": "file",
-      "bytes": 3746,
-      "sha256": "299add56d7b997d60d67e4257efe79177ef797cd5dc1ad0163c8e00313ed47d3"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/RealSense_D435i.yaml": {
-      "type": "file",
-      "bytes": 2461,
-      "sha256": "b8d3eb11da5c201ca3322d6b780716185017e2f445607618f1ad50f0aea1deb4"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/RealSense_T265.yaml": {
-      "type": "file",
-      "bytes": 3901,
-      "sha256": "520c0f62a9010a8f68aaa406345c26133e43005d153c66ebcb314d17ed3ccc6d"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/TUM-VI.yaml": {
-      "type": "file",
-      "bytes": 3900,
-      "sha256": "c725dbfdbfaeae549e1c398b3efc2a4828cb588efc81925acb9a1589f552010a"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/TUM-VI_far.yaml": {
-      "type": "file",
-      "bytes": 4184,
-      "sha256": "23d9290f7c9dcf212980cd8ce425f429beff19a1189031be6407a740161499d1"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/stereo_inertial_euroc.cc": {
-      "type": "file",
-      "bytes": 9992,
-      "sha256": "652979ce9058c9a8cd319710a0578174d2f8117ed186133243f356d291b00b69"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/stereo_inertial_realsense_D435i.cc": {
-      "type": "file",
-      "bytes": 18202,
-      "sha256": "b03a2c6ca6ad3d5d729a6afd22a2efad1e4f6500ed2fee7885b4e3fa607e66af"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/stereo_inertial_realsense_t265.cc": {
-      "type": "file",
-      "bytes": 12929,
-      "sha256": "66ada3f3851800ca2b8a80a46e6b913253e4cdf52e9d21cde0e8346fedb816b6"
-    },
-    "phone/vslam/src/ORB_SLAM3-clang/Examples/Stereo-Inertial/stereo_inertial_tum_vi.cc": {
-      "type": "file",
-      "bytes": 12435,
-      "sha256": "b99400d58c8ef8499732bd47cb141d529a5d818e257a5d2b3352059922558471"
     },
     "phone/vslam/src/ORB_SLAM3-clang/LICENSE": {
       "type": "file",
@@ -4367,6 +4532,11 @@
       "bytes": 5122,
       "sha256": "b0f2f97e63726a54491f289728acc2fa204126e720f8ab740bf4d5c7866cbb61"
     },
+    "phone/ws_carto/src/cartographer/cartographer-config.cmake.in": {
+      "type": "file",
+      "bytes": 1646,
+      "sha256": "4039762203f87e9e88354266bddae6c18d5be713042a83761dfcbcba758ba846"
+    },
     "phone/ws_carto/src/cartographer/cartographer/BUILD.bazel": {
       "type": "file",
       "bytes": 3406,
@@ -6487,6 +6657,11 @@
       "bytes": 1807,
       "sha256": "31c3f123f58531ae796291f28522075e0af380c74c2dedad2ec8f1e9efced9c8"
     },
+    "phone/ws_carto/src/cartographer/cartographer/mapping/proto/pose_graph.proto": {
+      "type": "file",
+      "bytes": 1973,
+      "sha256": "f9b85ce5618b46ee23965444cae79f5b4b52244fb313bfae53a665ad514a21d6"
+    },
     "phone/ws_carto/src/cartographer/cartographer/mapping/proto/pose_graph/constraint_builder_options.proto": {
       "type": "file",
       "bytes": 2507,
@@ -6496,11 +6671,6 @@
       "type": "file",
       "bytes": 2615,
       "sha256": "156b49fe61257678a31d38f2b508430371c211515505c5d15be13ee93e6ef438"
-    },
-    "phone/ws_carto/src/cartographer/cartographer/mapping/proto/pose_graph.proto": {
-      "type": "file",
-      "bytes": 1973,
-      "sha256": "f9b85ce5618b46ee23965444cae79f5b4b52244fb313bfae53a665ad514a21d6"
     },
     "phone/ws_carto/src/cartographer/cartographer/mapping/proto/pose_graph_options.proto": {
       "type": "file",
@@ -6986,11 +7156,6 @@
       "type": "file",
       "bytes": 2624,
       "sha256": "63e819c3b9dfaf8e6873671cbe61b283008cba0a139653b6c46b255313a75d2b"
-    },
-    "phone/ws_carto/src/cartographer/cartographer-config.cmake.in": {
-      "type": "file",
-      "bytes": 1646,
-      "sha256": "4039762203f87e9e88354266bddae6c18d5be713042a83761dfcbcba758ba846"
     },
     "phone/ws_carto/src/cartographer/cmake/functions.cmake": {
       "type": "file",
@@ -8164,8 +8329,8 @@
     },
     "phonecar.sh": {
       "type": "file",
-      "bytes": 2623,
-      "sha256": "5c0fb5dc60bbea8632f49586624551cfb7f90809b7a665528fc8be19dec0c0c1"
+      "bytes": 2801,
+      "sha256": "62fc42960703c84204df6bf135b96ffe2e69ead4479494464a6382d3a59b973a"
     },
     "runtime/README.md": {
       "type": "file",
@@ -8441,5 +8606,12 @@
       "type": "symlink",
       "target": "phone/vslam"
     }
-  }
+  },
+  "updates": [
+    {
+      "date": "2026-11-29",
+      "component": "lidar/delta2c",
+      "scope": "Local source integration and software tests; not a new phone export"
+    }
+  ]
 }

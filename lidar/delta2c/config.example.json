@@ -1,0 +1,15 @@
+{
+  "mode": "ssh",
+  "host": "phone.local",
+  "user": "YOUR_USERNAME",
+  "ssh_port": 22,
+  "remote_dir": "PhoneCar/lidar/delta2c",
+  "remote_python": "python3",
+  "serial_port": "auto",
+  "physical_json": "physical_state.json",
+  "output_dir": "runs",
+  "identity_file": null,
+  "known_hosts": null,
+  "host_key_alias": null,
+  "socket": null
+}

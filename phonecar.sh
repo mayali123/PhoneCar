@@ -14,6 +14,7 @@ usage() {
   setup-rviz [IP]      安装/更新手机用户目录中的 RViz 显示组件
   car-status [IP]      查看手机的遥控/串口/热点服务状态
   web [IP]             显示网页遥控地址
+  lidar [选项]        DELTA 2C 点云（--demo 演示；--config 配置路径）
 默认 IP：172.16.42.1；也可设置 MI6_PHONE_HOST。
 从电脑终端执行；rviz 需要 Linux x86-64 图形桌面。
 EOF
@@ -21,6 +22,9 @@ EOF
 action=${1:---help}
 if (( $# )); then shift; fi
 if [[ $action == --help || $action == -h ]]; then usage; exit 0; fi
+if [[ $action == lidar ]]; then
+    exec bash "$base/lidar/delta2c/start_live_view.sh" "$@"
+fi
 record=0
 if [[ $action == start && ${1:-} == --record ]]; then record=1; shift; fi
 host=${1:-${MI6_PHONE_HOST:-172.16.42.1}}
